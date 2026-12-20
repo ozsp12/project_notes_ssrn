@@ -1,0 +1,1969 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{Heisenberg1925}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=93ed8b754e9b3f332468bbbfa56e7602}{%
+           family={Heisenberg},
+           familyi={H\bibinitperiod},
+           given={Werner},
+           giveni={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{93ed8b754e9b3f332468bbbfa56e7602}
+      \strng{fullhash}{93ed8b754e9b3f332468bbbfa56e7602}
+      \strng{fullhashraw}{93ed8b754e9b3f332468bbbfa56e7602}
+      \strng{bibnamehash}{93ed8b754e9b3f332468bbbfa56e7602}
+      \strng{authorbibnamehash}{93ed8b754e9b3f332468bbbfa56e7602}
+      \strng{authornamehash}{93ed8b754e9b3f332468bbbfa56e7602}
+      \strng{authorfullhash}{93ed8b754e9b3f332468bbbfa56e7602}
+      \strng{authorfullhashraw}{93ed8b754e9b3f332468bbbfa56e7602}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Zeitschrift für Physik}
+      \field{title}{Über quantentheoretische Umdeutung kinematischer und mechanischer Beziehungen}
+      \field{volume}{33}
+      \field{year}{1925}
+      \field{pages}{879\bibrangedash 893}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1007/BF01328377
+      \endverb
+    \endentry
+    \entry{BornJordan1925}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=f3c12b2ab192a232977c790c202ae18a}{%
+           family={Born},
+           familyi={B\bibinitperiod},
+           given={Max},
+           giveni={M\bibinitperiod}}}%
+        {{hash=334b57ded8d68614d62f39b0c174290b}{%
+           family={Jordan},
+           familyi={J\bibinitperiod},
+           given={Pascual},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{02232e5e00e44a7b3804732ee4ab794c}
+      \strng{fullhash}{02232e5e00e44a7b3804732ee4ab794c}
+      \strng{fullhashraw}{02232e5e00e44a7b3804732ee4ab794c}
+      \strng{bibnamehash}{02232e5e00e44a7b3804732ee4ab794c}
+      \strng{authorbibnamehash}{02232e5e00e44a7b3804732ee4ab794c}
+      \strng{authornamehash}{02232e5e00e44a7b3804732ee4ab794c}
+      \strng{authorfullhash}{02232e5e00e44a7b3804732ee4ab794c}
+      \strng{authorfullhashraw}{02232e5e00e44a7b3804732ee4ab794c}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Zeitschrift für Physik}
+      \field{title}{Zur Quantenmechanik}
+      \field{volume}{34}
+      \field{year}{1925}
+      \field{pages}{858\bibrangedash 888}
+      \range{pages}{31}
+      \verb{doi}
+      \verb 10.1007/BF01328531
+      \endverb
+    \endentry
+    \entry{BornHeisenbergJordan1926}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=f3c12b2ab192a232977c790c202ae18a}{%
+           family={Born},
+           familyi={B\bibinitperiod},
+           given={Max},
+           giveni={M\bibinitperiod}}}%
+        {{hash=93ed8b754e9b3f332468bbbfa56e7602}{%
+           family={Heisenberg},
+           familyi={H\bibinitperiod},
+           given={Werner},
+           giveni={W\bibinitperiod}}}%
+        {{hash=334b57ded8d68614d62f39b0c174290b}{%
+           family={Jordan},
+           familyi={J\bibinitperiod},
+           given={Pascual},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{ceb56e48d241ed01c62f555867985007}
+      \strng{fullhash}{ceb56e48d241ed01c62f555867985007}
+      \strng{fullhashraw}{ceb56e48d241ed01c62f555867985007}
+      \strng{bibnamehash}{ceb56e48d241ed01c62f555867985007}
+      \strng{authorbibnamehash}{ceb56e48d241ed01c62f555867985007}
+      \strng{authornamehash}{ceb56e48d241ed01c62f555867985007}
+      \strng{authorfullhash}{ceb56e48d241ed01c62f555867985007}
+      \strng{authorfullhashraw}{ceb56e48d241ed01c62f555867985007}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Zeitschrift für Physik}
+      \field{title}{Zur Quantenmechanik. {II}.}
+      \field{volume}{35}
+      \field{year}{1926}
+      \field{pages}{557\bibrangedash 615}
+      \range{pages}{59}
+      \verb{doi}
+      \verb 10.1007/BF01379806
+      \endverb
+    \endentry
+    \entry{Schrodinger1926}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=d8dd71fe9dafefe942ea59295dee0ec4}{%
+           family={Schrödinger},
+           familyi={S\bibinitperiod},
+           given={Erwin},
+           giveni={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{d8dd71fe9dafefe942ea59295dee0ec4}
+      \strng{fullhash}{d8dd71fe9dafefe942ea59295dee0ec4}
+      \strng{fullhashraw}{d8dd71fe9dafefe942ea59295dee0ec4}
+      \strng{bibnamehash}{d8dd71fe9dafefe942ea59295dee0ec4}
+      \strng{authorbibnamehash}{d8dd71fe9dafefe942ea59295dee0ec4}
+      \strng{authornamehash}{d8dd71fe9dafefe942ea59295dee0ec4}
+      \strng{authorfullhash}{d8dd71fe9dafefe942ea59295dee0ec4}
+      \strng{authorfullhashraw}{d8dd71fe9dafefe942ea59295dee0ec4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annalen der Physik}
+      \field{number}{4}
+      \field{title}{Quantisierung als Eigenwertproblem}
+      \field{volume}{384}
+      \field{year}{1926}
+      \field{pages}{361\bibrangedash 376}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.1002/andp.19263840404
+      \endverb
+    \endentry
+    \entry{UhlenbeckGoudsmit1925}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=1c1a9ac2bbf20f52b2eecb530e5ec41f}{%
+           family={Uhlenbeck},
+           familyi={U\bibinitperiod},
+           given={George\bibnamedelima Eugene},
+           giveni={G\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=71aa14e43dbee4a79501c591944d821b}{%
+           family={Goudsmit},
+           familyi={G\bibinitperiod},
+           given={Samuel\bibnamedelima Abraham},
+           giveni={S\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{65cdd1e14c60b54450cc7836c6d059a9}
+      \strng{fullhash}{65cdd1e14c60b54450cc7836c6d059a9}
+      \strng{fullhashraw}{65cdd1e14c60b54450cc7836c6d059a9}
+      \strng{bibnamehash}{65cdd1e14c60b54450cc7836c6d059a9}
+      \strng{authorbibnamehash}{65cdd1e14c60b54450cc7836c6d059a9}
+      \strng{authornamehash}{65cdd1e14c60b54450cc7836c6d059a9}
+      \strng{authorfullhash}{65cdd1e14c60b54450cc7836c6d059a9}
+      \strng{authorfullhashraw}{65cdd1e14c60b54450cc7836c6d059a9}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Die Naturwissenschaften}
+      \field{number}{47}
+      \field{title}{Ersetzung der Hypothese vom unmechanischen Zwang durch eine Forderung bezüglich des inneren Verhaltens jedes einzelnen Elektrons}
+      \field{volume}{13}
+      \field{year}{1925}
+      \field{pages}{953\bibrangedash 954}
+      \range{pages}{2}
+      \verb{doi}
+      \verb 10.1007/BF01558878
+      \endverb
+    \endentry
+    \entry{Pauli1927}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=092601d1e9e8519accb07c37a0611492}{%
+           family={Pauli},
+           familyi={P\bibinitperiod},
+           given={Wolfgang},
+           giveni={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{092601d1e9e8519accb07c37a0611492}
+      \strng{fullhash}{092601d1e9e8519accb07c37a0611492}
+      \strng{fullhashraw}{092601d1e9e8519accb07c37a0611492}
+      \strng{bibnamehash}{092601d1e9e8519accb07c37a0611492}
+      \strng{authorbibnamehash}{092601d1e9e8519accb07c37a0611492}
+      \strng{authornamehash}{092601d1e9e8519accb07c37a0611492}
+      \strng{authorfullhash}{092601d1e9e8519accb07c37a0611492}
+      \strng{authorfullhashraw}{092601d1e9e8519accb07c37a0611492}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Zeitschrift für Physik}
+      \field{title}{Zur Quantenmechanik des magnetischen Elektrons}
+      \field{volume}{43}
+      \field{year}{1927}
+      \field{pages}{601\bibrangedash 623}
+      \range{pages}{23}
+      \verb{doi}
+      \verb 10.1007/BF01397326
+      \endverb
+    \endentry
+    \entry{Kragh1984}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=ba1a4c9dc4235b7b347e64113124f660}{%
+           family={Kragh},
+           familyi={K\bibinitperiod},
+           given={Helge},
+           giveni={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{ba1a4c9dc4235b7b347e64113124f660}
+      \strng{fullhash}{ba1a4c9dc4235b7b347e64113124f660}
+      \strng{fullhashraw}{ba1a4c9dc4235b7b347e64113124f660}
+      \strng{bibnamehash}{ba1a4c9dc4235b7b347e64113124f660}
+      \strng{authorbibnamehash}{ba1a4c9dc4235b7b347e64113124f660}
+      \strng{authornamehash}{ba1a4c9dc4235b7b347e64113124f660}
+      \strng{authorfullhash}{ba1a4c9dc4235b7b347e64113124f660}
+      \strng{authorfullhashraw}{ba1a4c9dc4235b7b347e64113124f660}
+      \field{extraname}{1}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{American Journal of Physics}
+      \field{number}{11}
+      \field{title}{Equation with the Many Fathers: The Klein--Gordon Equation in 1926}
+      \field{volume}{52}
+      \field{year}{1984}
+      \field{pages}{1024\bibrangedash 1033}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1119/1.13782
+      \endverb
+    \endentry
+    \entry{Dirac1928}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=59342ede3a101402b34939644b51ad06}{%
+           family={Dirac},
+           familyi={D\bibinitperiod},
+           given={Paul\bibnamedelimb Adrien\bibnamedelima Maurice},
+           giveni={P\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{59342ede3a101402b34939644b51ad06}
+      \strng{fullhash}{59342ede3a101402b34939644b51ad06}
+      \strng{fullhashraw}{59342ede3a101402b34939644b51ad06}
+      \strng{bibnamehash}{59342ede3a101402b34939644b51ad06}
+      \strng{authorbibnamehash}{59342ede3a101402b34939644b51ad06}
+      \strng{authornamehash}{59342ede3a101402b34939644b51ad06}
+      \strng{authorfullhash}{59342ede3a101402b34939644b51ad06}
+      \strng{authorfullhashraw}{59342ede3a101402b34939644b51ad06}
+      \field{extraname}{1}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the Royal Society of London A}
+      \field{title}{The Quantum Theory of the Electron}
+      \field{volume}{117}
+      \field{year}{1928}
+      \field{pages}{610\bibrangedash 624}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1098/rspa.1928.0023
+      \endverb
+    \endentry
+    \entry{Kragh1981}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=ba1a4c9dc4235b7b347e64113124f660}{%
+           family={Kragh},
+           familyi={K\bibinitperiod},
+           given={Helge},
+           giveni={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{ba1a4c9dc4235b7b347e64113124f660}
+      \strng{fullhash}{ba1a4c9dc4235b7b347e64113124f660}
+      \strng{fullhashraw}{ba1a4c9dc4235b7b347e64113124f660}
+      \strng{bibnamehash}{ba1a4c9dc4235b7b347e64113124f660}
+      \strng{authorbibnamehash}{ba1a4c9dc4235b7b347e64113124f660}
+      \strng{authornamehash}{ba1a4c9dc4235b7b347e64113124f660}
+      \strng{authorfullhash}{ba1a4c9dc4235b7b347e64113124f660}
+      \strng{authorfullhashraw}{ba1a4c9dc4235b7b347e64113124f660}
+      \field{extraname}{2}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Archive for History of Exact Sciences}
+      \field{number}{1}
+      \field{title}{The Genesis of Dirac's Relativistic Theory of Electrons}
+      \field{volume}{24}
+      \field{year}{1981}
+      \field{pages}{31\bibrangedash 67}
+      \range{pages}{37}
+      \verb{doi}
+      \verb 10.1007/BF00327714
+      \endverb
+    \endentry
+    \entry{Darwin1928}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=fda5fce95c86db23eadae4b70baf1f80}{%
+           family={Darwin},
+           familyi={D\bibinitperiod},
+           given={Charles\bibnamedelima Galton},
+           giveni={C\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+      }
+      \strng{namehash}{fda5fce95c86db23eadae4b70baf1f80}
+      \strng{fullhash}{fda5fce95c86db23eadae4b70baf1f80}
+      \strng{fullhashraw}{fda5fce95c86db23eadae4b70baf1f80}
+      \strng{bibnamehash}{fda5fce95c86db23eadae4b70baf1f80}
+      \strng{authorbibnamehash}{fda5fce95c86db23eadae4b70baf1f80}
+      \strng{authornamehash}{fda5fce95c86db23eadae4b70baf1f80}
+      \strng{authorfullhash}{fda5fce95c86db23eadae4b70baf1f80}
+      \strng{authorfullhashraw}{fda5fce95c86db23eadae4b70baf1f80}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the Royal Society of London A}
+      \field{number}{780}
+      \field{title}{The Wave Equations of the Electron}
+      \field{volume}{118}
+      \field{year}{1928}
+      \field{pages}{654\bibrangedash 680}
+      \range{pages}{27}
+      \verb{doi}
+      \verb 10.1098/rspa.1928.0076
+      \endverb
+    \endentry
+    \entry{Gordon1928}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=2b3a8e45fbf7f087ced2ecd9e00985bf}{%
+           family={Gordon},
+           familyi={G\bibinitperiod},
+           given={Walter},
+           giveni={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{2b3a8e45fbf7f087ced2ecd9e00985bf}
+      \strng{fullhash}{2b3a8e45fbf7f087ced2ecd9e00985bf}
+      \strng{fullhashraw}{2b3a8e45fbf7f087ced2ecd9e00985bf}
+      \strng{bibnamehash}{2b3a8e45fbf7f087ced2ecd9e00985bf}
+      \strng{authorbibnamehash}{2b3a8e45fbf7f087ced2ecd9e00985bf}
+      \strng{authornamehash}{2b3a8e45fbf7f087ced2ecd9e00985bf}
+      \strng{authorfullhash}{2b3a8e45fbf7f087ced2ecd9e00985bf}
+      \strng{authorfullhashraw}{2b3a8e45fbf7f087ced2ecd9e00985bf}
+      \field{extraname}{1}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Zeitschrift für Physik}
+      \field{title}{Die Energieniveaus des Wasserstoffatoms nach der Diracschen Quantentheorie des Elektrons}
+      \field{volume}{48}
+      \field{year}{1928}
+      \field{pages}{11\bibrangedash 14}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1007/BF01351570
+      \endverb
+    \endentry
+    \entry{Weyl1929}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=53a04b0452e82d11dbbb27d1587aac8a}{%
+           family={Weyl},
+           familyi={W\bibinitperiod},
+           given={Hermann},
+           giveni={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{53a04b0452e82d11dbbb27d1587aac8a}
+      \strng{fullhash}{53a04b0452e82d11dbbb27d1587aac8a}
+      \strng{fullhashraw}{53a04b0452e82d11dbbb27d1587aac8a}
+      \strng{bibnamehash}{53a04b0452e82d11dbbb27d1587aac8a}
+      \strng{authorbibnamehash}{53a04b0452e82d11dbbb27d1587aac8a}
+      \strng{authornamehash}{53a04b0452e82d11dbbb27d1587aac8a}
+      \strng{authorfullhash}{53a04b0452e82d11dbbb27d1587aac8a}
+      \strng{authorfullhashraw}{53a04b0452e82d11dbbb27d1587aac8a}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Zeitschrift für Physik}
+      \field{title}{Elektron und Gravitation. {I}}
+      \field{volume}{56}
+      \field{year}{1929}
+      \field{pages}{330\bibrangedash 352}
+      \range{pages}{23}
+      \verb{doi}
+      \verb 10.1007/BF01339504
+      \endverb
+    \endentry
+    \entry{Greiner}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=d51b4fc65f0446833f6a69fc1ef5bbcd}{%
+           family={Greiner},
+           familyi={G\bibinitperiod},
+           given={Walter},
+           giveni={W\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Berlin}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{d51b4fc65f0446833f6a69fc1ef5bbcd}
+      \strng{fullhash}{d51b4fc65f0446833f6a69fc1ef5bbcd}
+      \strng{fullhashraw}{d51b4fc65f0446833f6a69fc1ef5bbcd}
+      \strng{bibnamehash}{d51b4fc65f0446833f6a69fc1ef5bbcd}
+      \strng{authorbibnamehash}{d51b4fc65f0446833f6a69fc1ef5bbcd}
+      \strng{authornamehash}{d51b4fc65f0446833f6a69fc1ef5bbcd}
+      \strng{authorfullhash}{d51b4fc65f0446833f6a69fc1ef5bbcd}
+      \strng{authorfullhashraw}{d51b4fc65f0446833f6a69fc1ef5bbcd}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{3}
+      \field{title}{Relativistic Quantum Mechanics: Wave Equations}
+      \field{year}{2000}
+      \verb{doi}
+      \verb 10.1007/978-3-662-04275-5
+      \endverb
+    \endentry
+    \entry{Thaller1992}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=2552f958f2aef7b8c46b137393e6e014}{%
+           family={Thaller},
+           familyi={T\bibinitperiod},
+           given={Bernd},
+           giveni={B\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Berlin}%
+      }
+      \list{publisher}{1}{%
+        {Springer-Verlag}%
+      }
+      \strng{namehash}{2552f958f2aef7b8c46b137393e6e014}
+      \strng{fullhash}{2552f958f2aef7b8c46b137393e6e014}
+      \strng{fullhashraw}{2552f958f2aef7b8c46b137393e6e014}
+      \strng{bibnamehash}{2552f958f2aef7b8c46b137393e6e014}
+      \strng{authorbibnamehash}{2552f958f2aef7b8c46b137393e6e014}
+      \strng{authornamehash}{2552f958f2aef7b8c46b137393e6e014}
+      \strng{authorfullhash}{2552f958f2aef7b8c46b137393e6e014}
+      \strng{authorfullhashraw}{2552f958f2aef7b8c46b137393e6e014}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Dirac Equation}
+      \field{year}{1992}
+      \verb{doi}
+      \verb 10.1007/978-3-662-02753-0
+      \endverb
+    \endentry
+    \entry{Dirac1930}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=59342ede3a101402b34939644b51ad06}{%
+           family={Dirac},
+           familyi={D\bibinitperiod},
+           given={Paul\bibnamedelimb Adrien\bibnamedelima Maurice},
+           giveni={P\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{59342ede3a101402b34939644b51ad06}
+      \strng{fullhash}{59342ede3a101402b34939644b51ad06}
+      \strng{fullhashraw}{59342ede3a101402b34939644b51ad06}
+      \strng{bibnamehash}{59342ede3a101402b34939644b51ad06}
+      \strng{authorbibnamehash}{59342ede3a101402b34939644b51ad06}
+      \strng{authornamehash}{59342ede3a101402b34939644b51ad06}
+      \strng{authorfullhash}{59342ede3a101402b34939644b51ad06}
+      \strng{authorfullhashraw}{59342ede3a101402b34939644b51ad06}
+      \field{extraname}{2}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the Royal Society of London A}
+      \field{number}{801}
+      \field{title}{A Theory of Electrons and Protons}
+      \field{volume}{126}
+      \field{year}{1930}
+      \field{pages}{360\bibrangedash 365}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1098/rspa.1930.0013
+      \endverb
+    \endentry
+    \entry{Dirac1931}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=59342ede3a101402b34939644b51ad06}{%
+           family={Dirac},
+           familyi={D\bibinitperiod},
+           given={Paul\bibnamedelimb Adrien\bibnamedelima Maurice},
+           giveni={P\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{59342ede3a101402b34939644b51ad06}
+      \strng{fullhash}{59342ede3a101402b34939644b51ad06}
+      \strng{fullhashraw}{59342ede3a101402b34939644b51ad06}
+      \strng{bibnamehash}{59342ede3a101402b34939644b51ad06}
+      \strng{authorbibnamehash}{59342ede3a101402b34939644b51ad06}
+      \strng{authornamehash}{59342ede3a101402b34939644b51ad06}
+      \strng{authorfullhash}{59342ede3a101402b34939644b51ad06}
+      \strng{authorfullhashraw}{59342ede3a101402b34939644b51ad06}
+      \field{extraname}{3}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the Royal Society of London A}
+      \field{number}{821}
+      \field{title}{Quantised Singularities in the Electromagnetic Field}
+      \field{volume}{133}
+      \field{year}{1931}
+      \field{pages}{60\bibrangedash 72}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1098/rspa.1931.0130
+      \endverb
+    \endentry
+    \entry{Anderson1933}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=74bd33198bdd6aaa83f824d1e9768613}{%
+           family={Anderson},
+           familyi={A\bibinitperiod},
+           given={Carl\bibnamedelima David},
+           giveni={C\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+      }
+      \strng{namehash}{74bd33198bdd6aaa83f824d1e9768613}
+      \strng{fullhash}{74bd33198bdd6aaa83f824d1e9768613}
+      \strng{fullhashraw}{74bd33198bdd6aaa83f824d1e9768613}
+      \strng{bibnamehash}{74bd33198bdd6aaa83f824d1e9768613}
+      \strng{authorbibnamehash}{74bd33198bdd6aaa83f824d1e9768613}
+      \strng{authornamehash}{74bd33198bdd6aaa83f824d1e9768613}
+      \strng{authorfullhash}{74bd33198bdd6aaa83f824d1e9768613}
+      \strng{authorfullhashraw}{74bd33198bdd6aaa83f824d1e9768613}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physical Review}
+      \field{number}{6}
+      \field{title}{The Positive Electron}
+      \field{volume}{43}
+      \field{year}{1933}
+      \field{pages}{491\bibrangedash 494}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1103/PhysRev.43.491
+      \endverb
+    \endentry
+    \entry{Klein1929}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=b0def48f875b860fff8a469bb3b2c3f1}{%
+           family={Klein},
+           familyi={K\bibinitperiod},
+           given={Oskar\bibnamedelima Benjamin},
+           giveni={O\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+      }
+      \strng{namehash}{b0def48f875b860fff8a469bb3b2c3f1}
+      \strng{fullhash}{b0def48f875b860fff8a469bb3b2c3f1}
+      \strng{fullhashraw}{b0def48f875b860fff8a469bb3b2c3f1}
+      \strng{bibnamehash}{b0def48f875b860fff8a469bb3b2c3f1}
+      \strng{authorbibnamehash}{b0def48f875b860fff8a469bb3b2c3f1}
+      \strng{authornamehash}{b0def48f875b860fff8a469bb3b2c3f1}
+      \strng{authorfullhash}{b0def48f875b860fff8a469bb3b2c3f1}
+      \strng{authorfullhashraw}{b0def48f875b860fff8a469bb3b2c3f1}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Zeitschrift für Physik}
+      \field{title}{Die Reflexion von Elektronen an einem Potentialsprung nach der relativistischen Dynamik von Dirac}
+      \field{volume}{53}
+      \field{year}{1929}
+      \field{pages}{157\bibrangedash 165}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1007/BF01339716
+      \endverb
+    \endentry
+    \entry{Schwartz2014}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=1e7b6dde56467cb787f369fadc91b2df}{%
+           family={Schwartz},
+           familyi={S\bibinitperiod},
+           given={Matthew\bibnamedelima D.},
+           giveni={M\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cambridge}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{1e7b6dde56467cb787f369fadc91b2df}
+      \strng{fullhash}{1e7b6dde56467cb787f369fadc91b2df}
+      \strng{fullhashraw}{1e7b6dde56467cb787f369fadc91b2df}
+      \strng{bibnamehash}{1e7b6dde56467cb787f369fadc91b2df}
+      \strng{authorbibnamehash}{1e7b6dde56467cb787f369fadc91b2df}
+      \strng{authornamehash}{1e7b6dde56467cb787f369fadc91b2df}
+      \strng{authorfullhash}{1e7b6dde56467cb787f369fadc91b2df}
+      \strng{authorfullhashraw}{1e7b6dde56467cb787f369fadc91b2df}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9781107034730}
+      \field{title}{Quantum Field Theory and the Standard Model}
+      \field{year}{2014}
+      \verb{doi}
+      \verb 10.1017/9781139540940
+      \endverb
+    \endentry
+    \entry{Planck1901}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=b70f9b82b1387fb65567789c543a0c4c}{%
+           family={Planck},
+           familyi={P\bibinitperiod},
+           given={Max},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{b70f9b82b1387fb65567789c543a0c4c}
+      \strng{fullhash}{b70f9b82b1387fb65567789c543a0c4c}
+      \strng{fullhashraw}{b70f9b82b1387fb65567789c543a0c4c}
+      \strng{bibnamehash}{b70f9b82b1387fb65567789c543a0c4c}
+      \strng{authorbibnamehash}{b70f9b82b1387fb65567789c543a0c4c}
+      \strng{authornamehash}{b70f9b82b1387fb65567789c543a0c4c}
+      \strng{authorfullhash}{b70f9b82b1387fb65567789c543a0c4c}
+      \strng{authorfullhashraw}{b70f9b82b1387fb65567789c543a0c4c}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annalen der Physik}
+      \field{number}{3}
+      \field{title}{Ueber das Gesetz der Energieverteilung im Normalspectrum}
+      \field{volume}{309}
+      \field{year}{1901}
+      \field{pages}{553\bibrangedash 563}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1002/andp.19013090310
+      \endverb
+    \endentry
+    \entry{Einstein1905}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=3ebf53e52a3ce84f0ffb8553200a6a63}{%
+           family={Einstein},
+           familyi={E\bibinitperiod},
+           given={Albert},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{3ebf53e52a3ce84f0ffb8553200a6a63}
+      \strng{fullhash}{3ebf53e52a3ce84f0ffb8553200a6a63}
+      \strng{fullhashraw}{3ebf53e52a3ce84f0ffb8553200a6a63}
+      \strng{bibnamehash}{3ebf53e52a3ce84f0ffb8553200a6a63}
+      \strng{authorbibnamehash}{3ebf53e52a3ce84f0ffb8553200a6a63}
+      \strng{authornamehash}{3ebf53e52a3ce84f0ffb8553200a6a63}
+      \strng{authorfullhash}{3ebf53e52a3ce84f0ffb8553200a6a63}
+      \strng{authorfullhashraw}{3ebf53e52a3ce84f0ffb8553200a6a63}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annalen der Physik}
+      \field{number}{10}
+      \field{title}{Zur Elektrodynamik bewegter Körper}
+      \field{volume}{322}
+      \field{year}{1905}
+      \field{pages}{891\bibrangedash 921}
+      \range{pages}{31}
+      \verb{doi}
+      \verb 10.1002/andp.19053221004
+      \endverb
+    \endentry
+    \entry{EinsteinLight1905}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=3ebf53e52a3ce84f0ffb8553200a6a63}{%
+           family={Einstein},
+           familyi={E\bibinitperiod},
+           given={Albert},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{3ebf53e52a3ce84f0ffb8553200a6a63}
+      \strng{fullhash}{3ebf53e52a3ce84f0ffb8553200a6a63}
+      \strng{fullhashraw}{3ebf53e52a3ce84f0ffb8553200a6a63}
+      \strng{bibnamehash}{3ebf53e52a3ce84f0ffb8553200a6a63}
+      \strng{authorbibnamehash}{3ebf53e52a3ce84f0ffb8553200a6a63}
+      \strng{authornamehash}{3ebf53e52a3ce84f0ffb8553200a6a63}
+      \strng{authorfullhash}{3ebf53e52a3ce84f0ffb8553200a6a63}
+      \strng{authorfullhashraw}{3ebf53e52a3ce84f0ffb8553200a6a63}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annalen der Physik}
+      \field{number}{6}
+      \field{title}{Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt}
+      \field{volume}{322}
+      \field{year}{1905}
+      \field{pages}{132\bibrangedash 148}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1002/andp.19053220607
+      \endverb
+    \endentry
+    \entry{Bohr1913}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=09ca20fddac431fc5e6dae0595c682f8}{%
+           family={Bohr},
+           familyi={B\bibinitperiod},
+           given={Niels},
+           giveni={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{09ca20fddac431fc5e6dae0595c682f8}
+      \strng{fullhash}{09ca20fddac431fc5e6dae0595c682f8}
+      \strng{fullhashraw}{09ca20fddac431fc5e6dae0595c682f8}
+      \strng{bibnamehash}{09ca20fddac431fc5e6dae0595c682f8}
+      \strng{authorbibnamehash}{09ca20fddac431fc5e6dae0595c682f8}
+      \strng{authornamehash}{09ca20fddac431fc5e6dae0595c682f8}
+      \strng{authorfullhash}{09ca20fddac431fc5e6dae0595c682f8}
+      \strng{authorfullhashraw}{09ca20fddac431fc5e6dae0595c682f8}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Philosophical Magazine}
+      \field{number}{151}
+      \field{title}{On the Constitution of Atoms and Molecules}
+      \field{volume}{26}
+      \field{year}{1913}
+      \field{pages}{1\bibrangedash 25}
+      \range{pages}{25}
+      \verb{doi}
+      \verb 10.1080/14786441308634955
+      \endverb
+    \endentry
+    \entry{SternGerlach1922}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=e8bec268e1e2f12c6ac2fc541ebae024}{%
+           family={Stern},
+           familyi={S\bibinitperiod},
+           given={Otto},
+           giveni={O\bibinitperiod}}}%
+        {{hash=350d48cc1810f2b992ed2aa8eb60628e}{%
+           family={Gerlach},
+           familyi={G\bibinitperiod},
+           given={Walther},
+           giveni={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{4dab2e8cfd96aa48a6e3278d1f6196a0}
+      \strng{fullhash}{4dab2e8cfd96aa48a6e3278d1f6196a0}
+      \strng{fullhashraw}{4dab2e8cfd96aa48a6e3278d1f6196a0}
+      \strng{bibnamehash}{4dab2e8cfd96aa48a6e3278d1f6196a0}
+      \strng{authorbibnamehash}{4dab2e8cfd96aa48a6e3278d1f6196a0}
+      \strng{authornamehash}{4dab2e8cfd96aa48a6e3278d1f6196a0}
+      \strng{authorfullhash}{4dab2e8cfd96aa48a6e3278d1f6196a0}
+      \strng{authorfullhashraw}{4dab2e8cfd96aa48a6e3278d1f6196a0}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Zeitschrift für Physik}
+      \field{number}{1}
+      \field{title}{Der experimentelle Nachweis der Richtungsquantelung im Magnetfeld}
+      \field{volume}{9}
+      \field{year}{1922}
+      \field{pages}{349\bibrangedash 352}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1007/BF01326983
+      \endverb
+    \endentry
+    \entry{Born1926Probability}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=f3c12b2ab192a232977c790c202ae18a}{%
+           family={Born},
+           familyi={B\bibinitperiod},
+           given={Max},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{f3c12b2ab192a232977c790c202ae18a}
+      \strng{fullhash}{f3c12b2ab192a232977c790c202ae18a}
+      \strng{fullhashraw}{f3c12b2ab192a232977c790c202ae18a}
+      \strng{bibnamehash}{f3c12b2ab192a232977c790c202ae18a}
+      \strng{authorbibnamehash}{f3c12b2ab192a232977c790c202ae18a}
+      \strng{authornamehash}{f3c12b2ab192a232977c790c202ae18a}
+      \strng{authorfullhash}{f3c12b2ab192a232977c790c202ae18a}
+      \strng{authorfullhashraw}{f3c12b2ab192a232977c790c202ae18a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Zeitschrift für Physik}
+      \field{title}{Zur Quantenmechanik der Sto{ß}vänge}
+      \field{volume}{37}
+      \field{year}{1926}
+      \field{pages}{863\bibrangedash 867}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1007/BF01397477
+      \endverb
+    \endentry
+    \entry{Thomas1926}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=0ffdd8e4228ddef44eafd8cb822bb8a8}{%
+           family={Thomas},
+           familyi={T\bibinitperiod},
+           given={Llewellyn\bibnamedelima Hilleth},
+           giveni={L\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+      }
+      \strng{namehash}{0ffdd8e4228ddef44eafd8cb822bb8a8}
+      \strng{fullhash}{0ffdd8e4228ddef44eafd8cb822bb8a8}
+      \strng{fullhashraw}{0ffdd8e4228ddef44eafd8cb822bb8a8}
+      \strng{bibnamehash}{0ffdd8e4228ddef44eafd8cb822bb8a8}
+      \strng{authorbibnamehash}{0ffdd8e4228ddef44eafd8cb822bb8a8}
+      \strng{authornamehash}{0ffdd8e4228ddef44eafd8cb822bb8a8}
+      \strng{authorfullhash}{0ffdd8e4228ddef44eafd8cb822bb8a8}
+      \strng{authorfullhashraw}{0ffdd8e4228ddef44eafd8cb822bb8a8}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Philosophical Magazine}
+      \field{number}{13}
+      \field{title}{The Kinematics of an Electron with an Axis}
+      \field{volume}{3}
+      \field{year}{1927}
+      \field{pages}{1\bibrangedash 22}
+      \range{pages}{22}
+      \verb{doi}
+      \verb 10.1080/14786442708564295
+      \endverb
+    \endentry
+    \entry{Tsutsui2025}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=9e81e5d93f5275f549882b69935f2f00}{%
+           family={Tsutsui},
+           familyi={T\bibinitperiod},
+           given={Thiago\bibnamedelima T.},
+           giveni={T\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=75f97bcb438d333936841d67fd79d5e2}{%
+           family={Silva},
+           familyi={S\bibinitperiod},
+           given={Edilberto\bibnamedelima O.},
+           giveni={E\bibinitperiod\bibinitdelim O\bibinitperiod}}}%
+        {{hash=6e966b3eb660c30bbcb98a377566b394}{%
+           family={Castro},
+           familyi={C\bibinitperiod},
+           given={Antonio\bibnamedelimb S.\bibnamedelimi M.},
+           giveni={A\bibinitperiod\bibinitdelim S\bibinitperiod\bibinitdelim M\bibinitperiod},
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+        {{hash=684ca5191e3273540a6a769e52a5a597}{%
+           family={Andrade},
+           familyi={A\bibinitperiod},
+           given={Fabiano\bibnamedelima M.},
+           giveni={F\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{012696a0cf0b04fd9471001e1a7f6ecc}
+      \strng{fullhash}{f6bd68964e20ca7fd80bb9e4ba50189b}
+      \strng{fullhashraw}{f6bd68964e20ca7fd80bb9e4ba50189b}
+      \strng{bibnamehash}{012696a0cf0b04fd9471001e1a7f6ecc}
+      \strng{authorbibnamehash}{012696a0cf0b04fd9471001e1a7f6ecc}
+      \strng{authornamehash}{012696a0cf0b04fd9471001e1a7f6ecc}
+      \strng{authorfullhash}{f6bd68964e20ca7fd80bb9e4ba50189b}
+      \strng{authorfullhashraw}{f6bd68964e20ca7fd80bb9e4ba50189b}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{053001}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{European Journal of Physics}
+      \field{number}{5}
+      \field{title}{The {Dirac} equation: historical context, comparisons with the {Schrödinger} and {Klein--Gordon} equations, and elementary consequences}
+      \field{volume}{46}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \verb{doi}
+      \verb 10.1088/1361-6404/adf9a5
+      \endverb
+      \verb{eprint}
+      \verb 2504.17797
+      \endverb
+    \endentry
+    \entry{DiracBook}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=59342ede3a101402b34939644b51ad06}{%
+           family={Dirac},
+           familyi={D\bibinitperiod},
+           given={Paul\bibnamedelimb Adrien\bibnamedelima Maurice},
+           giveni={P\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Oxford}%
+      }
+      \list{publisher}{1}{%
+        {Oxford University Press}%
+      }
+      \strng{namehash}{59342ede3a101402b34939644b51ad06}
+      \strng{fullhash}{59342ede3a101402b34939644b51ad06}
+      \strng{fullhashraw}{59342ede3a101402b34939644b51ad06}
+      \strng{bibnamehash}{59342ede3a101402b34939644b51ad06}
+      \strng{authorbibnamehash}{59342ede3a101402b34939644b51ad06}
+      \strng{authornamehash}{59342ede3a101402b34939644b51ad06}
+      \strng{authorfullhash}{59342ede3a101402b34939644b51ad06}
+      \strng{authorfullhashraw}{59342ede3a101402b34939644b51ad06}
+      \field{extraname}{4}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{4}
+      \field{title}{The Principles of Quantum Mechanics}
+      \field{year}{1958}
+    \endentry
+    \entry{DeLeo2006}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=b4ed19ff57539b2c4c1a82e5478a75a8}{%
+           family={De\bibnamedelima Leo},
+           familyi={D\bibinitperiod\bibinitdelim L\bibinitperiod},
+           given={Stefano},
+           giveni={S\bibinitperiod}}}%
+        {{hash=e8b75f90b04771a1611e50dd6be7b3aa}{%
+           family={Rotelli},
+           familyi={R\bibinitperiod},
+           given={Pietro},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{ff6b297658f667857da43c17737e7318}
+      \strng{fullhash}{ff6b297658f667857da43c17737e7318}
+      \strng{fullhashraw}{ff6b297658f667857da43c17737e7318}
+      \strng{bibnamehash}{ff6b297658f667857da43c17737e7318}
+      \strng{authorbibnamehash}{ff6b297658f667857da43c17737e7318}
+      \strng{authornamehash}{ff6b297658f667857da43c17737e7318}
+      \strng{authorfullhash}{ff6b297658f667857da43c17737e7318}
+      \strng{authorfullhashraw}{ff6b297658f667857da43c17737e7318}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The European Physical Journal C}
+      \field{title}{Above Barrier Dirac Multiple Scattering and Resonances}
+      \field{volume}{46}
+      \field{year}{2006}
+      \field{pages}{551\bibrangedash 558}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1140/epjc/s2006-02511-1
+      \endverb
+    \endentry
+    \entry{DeLeo2007}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=b4ed19ff57539b2c4c1a82e5478a75a8}{%
+           family={De\bibnamedelima Leo},
+           familyi={D\bibinitperiod\bibinitdelim L\bibinitperiod},
+           given={Stefano},
+           giveni={S\bibinitperiod}}}%
+        {{hash=e8b75f90b04771a1611e50dd6be7b3aa}{%
+           family={Rotelli},
+           familyi={R\bibinitperiod},
+           given={Pietro},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{ff6b297658f667857da43c17737e7318}
+      \strng{fullhash}{ff6b297658f667857da43c17737e7318}
+      \strng{fullhashraw}{ff6b297658f667857da43c17737e7318}
+      \strng{bibnamehash}{ff6b297658f667857da43c17737e7318}
+      \strng{authorbibnamehash}{ff6b297658f667857da43c17737e7318}
+      \strng{authornamehash}{ff6b297658f667857da43c17737e7318}
+      \strng{authorfullhash}{ff6b297658f667857da43c17737e7318}
+      \strng{authorfullhashraw}{ff6b297658f667857da43c17737e7318}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The European Physical Journal C}
+      \field{title}{Dirac Equation Studies in the Tunnelling Energy Zone}
+      \field{volume}{51}
+      \field{year}{2007}
+      \field{pages}{241\bibrangedash 247}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1140/epjc/s10052-007-0283-0
+      \endverb
+    \endentry
+    \entry{DeLeoRotelliPRA2006}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=b4ed19ff57539b2c4c1a82e5478a75a8}{%
+           family={De\bibnamedelima Leo},
+           familyi={D\bibinitperiod\bibinitdelim L\bibinitperiod},
+           given={Stefano},
+           giveni={S\bibinitperiod}}}%
+        {{hash=e8b75f90b04771a1611e50dd6be7b3aa}{%
+           family={Rotelli},
+           familyi={R\bibinitperiod},
+           given={Pietro},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{ff6b297658f667857da43c17737e7318}
+      \strng{fullhash}{ff6b297658f667857da43c17737e7318}
+      \strng{fullhashraw}{ff6b297658f667857da43c17737e7318}
+      \strng{bibnamehash}{ff6b297658f667857da43c17737e7318}
+      \strng{authorbibnamehash}{ff6b297658f667857da43c17737e7318}
+      \strng{authornamehash}{ff6b297658f667857da43c17737e7318}
+      \strng{authorfullhash}{ff6b297658f667857da43c17737e7318}
+      \strng{authorfullhashraw}{ff6b297658f667857da43c17737e7318}
+      \field{extraname}{3}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physical Review A}
+      \field{title}{Barrier Paradox in the Klein Zone}
+      \field{volume}{73}
+      \field{year}{2006}
+      \field{pages}{042107}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1103/PhysRevA.73.042107
+      \endverb
+    \endentry
+    \entry{CalogeracosDombey1999}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=8a7964a5a8f5d223fa8aca21986b79f1}{%
+           family={Calogeracos},
+           familyi={C\bibinitperiod},
+           given={Alex},
+           giveni={A\bibinitperiod}}}%
+        {{hash=09d7a5f98916758341a8e547427f49c3}{%
+           family={Dombey},
+           familyi={D\bibinitperiod},
+           given={Norman},
+           giveni={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{0a709eb17462afbb6a90e2f2cac464aa}
+      \strng{fullhash}{0a709eb17462afbb6a90e2f2cac464aa}
+      \strng{fullhashraw}{0a709eb17462afbb6a90e2f2cac464aa}
+      \strng{bibnamehash}{0a709eb17462afbb6a90e2f2cac464aa}
+      \strng{authorbibnamehash}{0a709eb17462afbb6a90e2f2cac464aa}
+      \strng{authornamehash}{0a709eb17462afbb6a90e2f2cac464aa}
+      \strng{authorfullhash}{0a709eb17462afbb6a90e2f2cac464aa}
+      \strng{authorfullhashraw}{0a709eb17462afbb6a90e2f2cac464aa}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Contemporary Physics}
+      \field{number}{5}
+      \field{title}{History and Physics of the Klein Paradox}
+      \field{volume}{40}
+      \field{year}{1999}
+      \field{pages}{313\bibrangedash 321}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1080/001075199181387
+      \endverb
+    \endentry
+    \entry{DombeyCalogeracos1999}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=09d7a5f98916758341a8e547427f49c3}{%
+           family={Dombey},
+           familyi={D\bibinitperiod},
+           given={Norman},
+           giveni={N\bibinitperiod}}}%
+        {{hash=8a7964a5a8f5d223fa8aca21986b79f1}{%
+           family={Calogeracos},
+           familyi={C\bibinitperiod},
+           given={Alex},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{126070cbbd5b52d9c931fe189c3fc1f6}
+      \strng{fullhash}{126070cbbd5b52d9c931fe189c3fc1f6}
+      \strng{fullhashraw}{126070cbbd5b52d9c931fe189c3fc1f6}
+      \strng{bibnamehash}{126070cbbd5b52d9c931fe189c3fc1f6}
+      \strng{authorbibnamehash}{126070cbbd5b52d9c931fe189c3fc1f6}
+      \strng{authornamehash}{126070cbbd5b52d9c931fe189c3fc1f6}
+      \strng{authorfullhash}{126070cbbd5b52d9c931fe189c3fc1f6}
+      \strng{authorfullhashraw}{126070cbbd5b52d9c931fe189c3fc1f6}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physics Reports}
+      \field{number}{1--3}
+      \field{title}{Seventy Years of the Klein Paradox}
+      \field{volume}{315}
+      \field{year}{1999}
+      \field{pages}{41\bibrangedash 58}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1016/S0370-1573(99)00023-X
+      \endverb
+    \endentry
+    \entry{McKellarStephenson1987}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=1c74fc223fb2ccac9b8aebe368be5c13}{%
+           family={McKellar},
+           familyi={M\bibinitperiod},
+           given={Bruce\bibnamedelimb H.\bibnamedelimi J.},
+           giveni={B\bibinitperiod\bibinitdelim H\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=2797f8e2aadaf5d5b03cefd9d51641ff}{%
+           family={Stephenson},
+           familyi={S\bibinitperiod},
+           given={Jr.},
+           giveni={J\bibinitperiod},
+           suffix={G.\bibnamedelimi J.},
+           suffixi={G\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \strng{namehash}{bb25dd28954ab8802f01e8210fdcd7bf}
+      \strng{fullhash}{bb25dd28954ab8802f01e8210fdcd7bf}
+      \strng{fullhashraw}{bb25dd28954ab8802f01e8210fdcd7bf}
+      \strng{bibnamehash}{bb25dd28954ab8802f01e8210fdcd7bf}
+      \strng{authorbibnamehash}{bb25dd28954ab8802f01e8210fdcd7bf}
+      \strng{authornamehash}{bb25dd28954ab8802f01e8210fdcd7bf}
+      \strng{authorfullhash}{bb25dd28954ab8802f01e8210fdcd7bf}
+      \strng{authorfullhashraw}{bb25dd28954ab8802f01e8210fdcd7bf}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physical Review A}
+      \field{number}{6}
+      \field{title}{Klein Paradox and the {Dirac}--{Kronig}--{Penney} Model}
+      \field{volume}{36}
+      \field{year}{1987}
+      \field{pages}{2566\bibrangedash 2569}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1103/PhysRevA.36.2566
+      \endverb
+    \endentry
+    \entry{CohenTannoudji2019}{book}{}{}
+      \name{author}{3}{}{%
+        {{hash=b424d6eadf894bf83fcb843c19382d7a}{%
+           family={Cohen-Tannoudji},
+           familyi={C\bibinithyphendelim T\bibinitperiod},
+           given={Claude},
+           giveni={C\bibinitperiod}}}%
+        {{hash=1b77617a288ff1ae2dd6c4b93ff6c21c}{%
+           family={Diu},
+           familyi={D\bibinitperiod},
+           given={Bernard},
+           giveni={B\bibinitperiod}}}%
+        {{hash=bc88c0350af8e4f57c2ce6799c84f28f}{%
+           family={Laloë},
+           familyi={L\bibinitperiod},
+           given={Franck},
+           giveni={F\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Wiley-VCH}%
+      }
+      \strng{namehash}{e5d4f56e984ae30c9e3f05c877895ee1}
+      \strng{fullhash}{e5d4f56e984ae30c9e3f05c877895ee1}
+      \strng{fullhashraw}{e5d4f56e984ae30c9e3f05c877895ee1}
+      \strng{bibnamehash}{e5d4f56e984ae30c9e3f05c877895ee1}
+      \strng{authorbibnamehash}{e5d4f56e984ae30c9e3f05c877895ee1}
+      \strng{authornamehash}{e5d4f56e984ae30c9e3f05c877895ee1}
+      \strng{authorfullhash}{e5d4f56e984ae30c9e3f05c877895ee1}
+      \strng{authorfullhashraw}{e5d4f56e984ae30c9e3f05c877895ee1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{2}
+      \field{isbn}{9783527345533}
+      \field{title}{Quantum Mechanics, Volume I: Basic Concepts, Tools, and Applications}
+      \field{year}{2019}
+    \endentry
+    \entry{SakuraiNapolitano2020}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=2a0142dcf0424b77c2f88a3681c7823f}{%
+           family={Sakurai},
+           familyi={S\bibinitperiod},
+           given={Jun\bibnamedelima John},
+           giveni={J\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=b87d786f54d3cf33fabdda13f1df174d}{%
+           family={Napolitano},
+           familyi={N\bibinitperiod},
+           given={Jim},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{e2f06043b51f62807aaa99574b4e048e}
+      \strng{fullhash}{e2f06043b51f62807aaa99574b4e048e}
+      \strng{fullhashraw}{e2f06043b51f62807aaa99574b4e048e}
+      \strng{bibnamehash}{e2f06043b51f62807aaa99574b4e048e}
+      \strng{authorbibnamehash}{e2f06043b51f62807aaa99574b4e048e}
+      \strng{authornamehash}{e2f06043b51f62807aaa99574b4e048e}
+      \strng{authorfullhash}{e2f06043b51f62807aaa99574b4e048e}
+      \strng{authorfullhashraw}{e2f06043b51f62807aaa99574b4e048e}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{3}
+      \field{isbn}{9781108473224}
+      \field{title}{Modern Quantum Mechanics}
+      \field{year}{2020}
+      \verb{doi}
+      \verb 10.1017/9781108587280
+      \endverb
+    \endentry
+    \entry{Weinberg1995}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=15e144c72b0b9d10db00ddc6d37a19e6}{%
+           family={Weinberg},
+           familyi={W\bibinitperiod},
+           given={Steven},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cambridge}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{15e144c72b0b9d10db00ddc6d37a19e6}
+      \strng{fullhash}{15e144c72b0b9d10db00ddc6d37a19e6}
+      \strng{fullhashraw}{15e144c72b0b9d10db00ddc6d37a19e6}
+      \strng{bibnamehash}{15e144c72b0b9d10db00ddc6d37a19e6}
+      \strng{authorbibnamehash}{15e144c72b0b9d10db00ddc6d37a19e6}
+      \strng{authornamehash}{15e144c72b0b9d10db00ddc6d37a19e6}
+      \strng{authorfullhash}{15e144c72b0b9d10db00ddc6d37a19e6}
+      \strng{authorfullhashraw}{15e144c72b0b9d10db00ddc6d37a19e6}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9780521550017}
+      \field{title}{The Quantum Theory of Fields, Volume I: Foundations}
+      \field{year}{1995}
+    \endentry
+    \entry{Wigner1939}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=b968c15ca2cee42ebe363f320d5d0373}{%
+           family={Wigner},
+           familyi={W\bibinitperiod},
+           given={Eugene\bibnamedelima Paul},
+           giveni={E\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+      }
+      \strng{namehash}{b968c15ca2cee42ebe363f320d5d0373}
+      \strng{fullhash}{b968c15ca2cee42ebe363f320d5d0373}
+      \strng{fullhashraw}{b968c15ca2cee42ebe363f320d5d0373}
+      \strng{bibnamehash}{b968c15ca2cee42ebe363f320d5d0373}
+      \strng{authorbibnamehash}{b968c15ca2cee42ebe363f320d5d0373}
+      \strng{authornamehash}{b968c15ca2cee42ebe363f320d5d0373}
+      \strng{authorfullhash}{b968c15ca2cee42ebe363f320d5d0373}
+      \strng{authorfullhashraw}{b968c15ca2cee42ebe363f320d5d0373}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annals of Mathematics}
+      \field{number}{1}
+      \field{title}{On Unitary Representations of the Inhomogeneous Lorentz Group}
+      \field{volume}{40}
+      \field{year}{1939}
+      \field{pages}{149\bibrangedash 204}
+      \range{pages}{56}
+      \verb{doi}
+      \verb 10.2307/1968551
+      \endverb
+    \endentry
+    \entry{Klein1926}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=5bedc08c7b152ce15136c0d9e1941e0b}{%
+           family={Klein},
+           familyi={K\bibinitperiod},
+           given={Oskar},
+           giveni={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{5bedc08c7b152ce15136c0d9e1941e0b}
+      \strng{fullhash}{5bedc08c7b152ce15136c0d9e1941e0b}
+      \strng{fullhashraw}{5bedc08c7b152ce15136c0d9e1941e0b}
+      \strng{bibnamehash}{5bedc08c7b152ce15136c0d9e1941e0b}
+      \strng{authorbibnamehash}{5bedc08c7b152ce15136c0d9e1941e0b}
+      \strng{authornamehash}{5bedc08c7b152ce15136c0d9e1941e0b}
+      \strng{authorfullhash}{5bedc08c7b152ce15136c0d9e1941e0b}
+      \strng{authorfullhashraw}{5bedc08c7b152ce15136c0d9e1941e0b}
+      \field{extraname}{2}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Zeitschrift für Physik}
+      \field{title}{Quantentheorie und fünfdimensionale Relativitätstheorie}
+      \field{volume}{37}
+      \field{year}{1926}
+      \field{pages}{895\bibrangedash 906}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1007/BF01397481
+      \endverb
+    \endentry
+    \entry{Fock1926}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=13444aaff4128ab9f9acfb1b7a45ce2b}{%
+           family={Fock},
+           familyi={F\bibinitperiod},
+           given={Vladimir\bibnamedelima Aleksandrovich},
+           giveni={V\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{13444aaff4128ab9f9acfb1b7a45ce2b}
+      \strng{fullhash}{13444aaff4128ab9f9acfb1b7a45ce2b}
+      \strng{fullhashraw}{13444aaff4128ab9f9acfb1b7a45ce2b}
+      \strng{bibnamehash}{13444aaff4128ab9f9acfb1b7a45ce2b}
+      \strng{authorbibnamehash}{13444aaff4128ab9f9acfb1b7a45ce2b}
+      \strng{authornamehash}{13444aaff4128ab9f9acfb1b7a45ce2b}
+      \strng{authorfullhash}{13444aaff4128ab9f9acfb1b7a45ce2b}
+      \strng{authorfullhashraw}{13444aaff4128ab9f9acfb1b7a45ce2b}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Zeitschrift für Physik}
+      \field{title}{Über die invariante Form der Wellen- und der Bewegungsgleichungen für einen geladenen Massenpunkt}
+      \field{volume}{39}
+      \field{year}{1926}
+      \field{pages}{226\bibrangedash 232}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1007/BF01321989
+      \endverb
+    \endentry
+    \entry{Gordon1926}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=2b3a8e45fbf7f087ced2ecd9e00985bf}{%
+           family={Gordon},
+           familyi={G\bibinitperiod},
+           given={Walter},
+           giveni={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{2b3a8e45fbf7f087ced2ecd9e00985bf}
+      \strng{fullhash}{2b3a8e45fbf7f087ced2ecd9e00985bf}
+      \strng{fullhashraw}{2b3a8e45fbf7f087ced2ecd9e00985bf}
+      \strng{bibnamehash}{2b3a8e45fbf7f087ced2ecd9e00985bf}
+      \strng{authorbibnamehash}{2b3a8e45fbf7f087ced2ecd9e00985bf}
+      \strng{authornamehash}{2b3a8e45fbf7f087ced2ecd9e00985bf}
+      \strng{authorfullhash}{2b3a8e45fbf7f087ced2ecd9e00985bf}
+      \strng{authorfullhashraw}{2b3a8e45fbf7f087ced2ecd9e00985bf}
+      \field{extraname}{2}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Zeitschrift für Physik}
+      \field{title}{Der Comptoneffekt nach der Schrödingerschen Theorie}
+      \field{volume}{40}
+      \field{year}{1926}
+      \field{pages}{117\bibrangedash 133}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1007/BF01390840
+      \endverb
+    \endentry
+    \entry{LevyLeblond1967}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=9af6907b1f350020444d2cdc26e0925b}{%
+           family={Lévy-Leblond},
+           familyi={L\bibinithyphendelim L\bibinitperiod},
+           given={Jean-Marc},
+           giveni={J\bibinithyphendelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{9af6907b1f350020444d2cdc26e0925b}
+      \strng{fullhash}{9af6907b1f350020444d2cdc26e0925b}
+      \strng{fullhashraw}{9af6907b1f350020444d2cdc26e0925b}
+      \strng{bibnamehash}{9af6907b1f350020444d2cdc26e0925b}
+      \strng{authorbibnamehash}{9af6907b1f350020444d2cdc26e0925b}
+      \strng{authornamehash}{9af6907b1f350020444d2cdc26e0925b}
+      \strng{authorfullhash}{9af6907b1f350020444d2cdc26e0925b}
+      \strng{authorfullhashraw}{9af6907b1f350020444d2cdc26e0925b}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Communications in Mathematical Physics}
+      \field{number}{4}
+      \field{title}{Nonrelativistic Particles and Wave Equations}
+      \field{volume}{6}
+      \field{year}{1967}
+      \field{pages}{286\bibrangedash 311}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1007/BF01646020
+      \endverb
+    \endentry
+    \entry{BjorkenDrell1964}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=d9c85f24eebeceafa89dd8ab5006aaf8}{%
+           family={Bjorken},
+           familyi={B\bibinitperiod},
+           given={James\bibnamedelima D.},
+           giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+        {{hash=d8befab53b5a22899bd07fbad38afd64}{%
+           family={Drell},
+           familyi={D\bibinitperiod},
+           given={Sidney\bibnamedelima D.},
+           giveni={S\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {McGraw-Hill}%
+      }
+      \strng{namehash}{a40a7de4be71da40f15880cd5606ad96}
+      \strng{fullhash}{a40a7de4be71da40f15880cd5606ad96}
+      \strng{fullhashraw}{a40a7de4be71da40f15880cd5606ad96}
+      \strng{bibnamehash}{a40a7de4be71da40f15880cd5606ad96}
+      \strng{authorbibnamehash}{a40a7de4be71da40f15880cd5606ad96}
+      \strng{authornamehash}{a40a7de4be71da40f15880cd5606ad96}
+      \strng{authorfullhash}{a40a7de4be71da40f15880cd5606ad96}
+      \strng{authorfullhashraw}{a40a7de4be71da40f15880cd5606ad96}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9780070054936}
+      \field{title}{Relativistic Quantum Mechanics}
+      \field{year}{1964}
+    \endentry
+    \entry{PeskinSchroeder1995}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=7bad35ca708cc14703fbf71be1b2dda8}{%
+           family={Peskin},
+           familyi={P\bibinitperiod},
+           given={Michael\bibnamedelima E.},
+           giveni={M\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=cc0fe4ad0bcb2f8883e7f5e5b5287dd9}{%
+           family={Schroeder},
+           familyi={S\bibinitperiod},
+           given={Daniel\bibnamedelima V.},
+           giveni={D\bibinitperiod\bibinitdelim V\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Reading, MA}%
+      }
+      \list{publisher}{1}{%
+        {Addison-Wesley}%
+      }
+      \strng{namehash}{cbcdd646a15ae9af77377e5f1358ecb4}
+      \strng{fullhash}{cbcdd646a15ae9af77377e5f1358ecb4}
+      \strng{fullhashraw}{cbcdd646a15ae9af77377e5f1358ecb4}
+      \strng{bibnamehash}{cbcdd646a15ae9af77377e5f1358ecb4}
+      \strng{authorbibnamehash}{cbcdd646a15ae9af77377e5f1358ecb4}
+      \strng{authornamehash}{cbcdd646a15ae9af77377e5f1358ecb4}
+      \strng{authorfullhash}{cbcdd646a15ae9af77377e5f1358ecb4}
+      \strng{authorfullhashraw}{cbcdd646a15ae9af77377e5f1358ecb4}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9780201503975}
+      \field{title}{An Introduction to Quantum Field Theory}
+      \field{year}{1995}
+    \endentry
+    \entry{Pauli1936}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=092601d1e9e8519accb07c37a0611492}{%
+           family={Pauli},
+           familyi={P\bibinitperiod},
+           given={Wolfgang},
+           giveni={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{092601d1e9e8519accb07c37a0611492}
+      \strng{fullhash}{092601d1e9e8519accb07c37a0611492}
+      \strng{fullhashraw}{092601d1e9e8519accb07c37a0611492}
+      \strng{bibnamehash}{092601d1e9e8519accb07c37a0611492}
+      \strng{authorbibnamehash}{092601d1e9e8519accb07c37a0611492}
+      \strng{authornamehash}{092601d1e9e8519accb07c37a0611492}
+      \strng{authorfullhash}{092601d1e9e8519accb07c37a0611492}
+      \strng{authorfullhashraw}{092601d1e9e8519accb07c37a0611492}
+      \field{extraname}{2}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annales de l'Institut Henri Poincaré}
+      \field{number}{2}
+      \field{title}{Contributions mathématiques à la théorie des matrices de Dirac}
+      \field{volume}{6}
+      \field{year}{1936}
+      \field{pages}{109\bibrangedash 136}
+      \range{pages}{28}
+      \verb{urlraw}
+      \verb https://www.numdam.org/item/AIHP_1936__6_2_109_0/
+      \endverb
+      \verb{url}
+      \verb https://www.numdam.org/item/AIHP_1936__6_2_109_0/
+      \endverb
+    \endentry
+    \entry{FoldyWouthuysen1950}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=83be68187546ece88450a1455be1cef2}{%
+           family={Foldy},
+           familyi={F\bibinitperiod},
+           given={Leslie\bibnamedelima L.},
+           giveni={L\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=f8ebdb83ce1138a3cd987ed13f840d45}{%
+           family={Wouthuysen},
+           familyi={W\bibinitperiod},
+           given={Siegfried\bibnamedelima A.},
+           giveni={S\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{4b578856e13538e8a49074c4643d477f}
+      \strng{fullhash}{4b578856e13538e8a49074c4643d477f}
+      \strng{fullhashraw}{4b578856e13538e8a49074c4643d477f}
+      \strng{bibnamehash}{4b578856e13538e8a49074c4643d477f}
+      \strng{authorbibnamehash}{4b578856e13538e8a49074c4643d477f}
+      \strng{authornamehash}{4b578856e13538e8a49074c4643d477f}
+      \strng{authorfullhash}{4b578856e13538e8a49074c4643d477f}
+      \strng{authorfullhashraw}{4b578856e13538e8a49074c4643d477f}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physical Review}
+      \field{number}{1}
+      \field{title}{On the {Dirac} Theory of Spin 1/2 Particles and Its Non-Relativistic Limit}
+      \field{volume}{78}
+      \field{year}{1950}
+      \field{pages}{29\bibrangedash 36}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1103/PhysRev.78.29
+      \endverb
+    \endentry
+    \entry{Delphenich2012}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=b76217721b2c0f565a2e61eeb271c642}{%
+           family={Delphenich},
+           familyi={D\bibinitperiod},
+           given={David\bibnamedelima H.},
+           giveni={D\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+      }
+      \strng{namehash}{b76217721b2c0f565a2e61eeb271c642}
+      \strng{fullhash}{b76217721b2c0f565a2e61eeb271c642}
+      \strng{fullhashraw}{b76217721b2c0f565a2e61eeb271c642}
+      \strng{bibnamehash}{b76217721b2c0f565a2e61eeb271c642}
+      \strng{authorbibnamehash}{b76217721b2c0f565a2e61eeb271c642}
+      \strng{authornamehash}{b76217721b2c0f565a2e61eeb271c642}
+      \strng{authorfullhash}{b76217721b2c0f565a2e61eeb271c642}
+      \strng{authorfullhashraw}{b76217721b2c0f565a2e61eeb271c642}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{physics.gen-ph}
+      \field{eprinttype}{arxiv}
+      \field{note}{arXiv preprint}
+      \field{title}{The relativistic {Pauli} equation}
+      \field{year}{2012}
+      \verb{doi}
+      \verb 10.48550/arXiv.1207.5752
+      \endverb
+      \verb{eprint}
+      \verb 1207.5752
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/1207.5752
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/1207.5752
+      \endverb
+    \endentry
+    \entry{Gerritsma2011}{article}{}{}
+      \name{author}{10}{}{%
+        {{hash=06b9fbd27de01e096798c749541c89bd}{%
+           family={Gerritsma},
+           familyi={G\bibinitperiod},
+           given={Rene},
+           giveni={R\bibinitperiod}}}%
+        {{hash=c8a845053e0b4af2f91a834c4dd53f55}{%
+           family={Lanyon},
+           familyi={L\bibinitperiod},
+           given={Benjamin\bibnamedelima P.},
+           giveni={B\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=4add4c05995e317327d4dad269381501}{%
+           family={Kirchmair},
+           familyi={K\bibinitperiod},
+           given={Gerhard},
+           giveni={G\bibinitperiod}}}%
+        {{hash=c2f744cc1986727f32c6d79b1693aebd}{%
+           family={Zähringer},
+           familyi={Z\bibinitperiod},
+           given={Florian},
+           giveni={F\bibinitperiod}}}%
+        {{hash=fe4cbd56b193f81e88a4208defd8ae1c}{%
+           family={Hempel},
+           familyi={H\bibinitperiod},
+           given={Christian},
+           giveni={C\bibinitperiod}}}%
+        {{hash=69ba3f947524d363cd2571d4279f683b}{%
+           family={Casanova},
+           familyi={C\bibinitperiod},
+           given={Jorge},
+           giveni={J\bibinitperiod}}}%
+        {{hash=9954bf70780dd0d8c2244e40ebcbd628}{%
+           family={García-Ripoll},
+           familyi={G\bibinithyphendelim R\bibinitperiod},
+           given={Juan\bibnamedelima José},
+           giveni={J\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=861eb33a0a8d9913f3ff1cb83ab5de22}{%
+           family={Solano},
+           familyi={S\bibinitperiod},
+           given={Enrique},
+           giveni={E\bibinitperiod}}}%
+        {{hash=bd7a1095bcdd0757df7fbad3ac4eb2c5}{%
+           family={Blatt},
+           familyi={B\bibinitperiod},
+           given={Rainer},
+           giveni={R\bibinitperiod}}}%
+        {{hash=3d0d22c0785d4014945374b145758619}{%
+           family={Roos},
+           familyi={R\bibinitperiod},
+           given={Christian\bibnamedelima F.},
+           giveni={C\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+      }
+      \strng{namehash}{879c085907d112f1d315a861268f997d}
+      \strng{fullhash}{a369b4b077c15ee1f53dc4f64f9f8a6a}
+      \strng{fullhashraw}{a369b4b077c15ee1f53dc4f64f9f8a6a}
+      \strng{bibnamehash}{879c085907d112f1d315a861268f997d}
+      \strng{authorbibnamehash}{879c085907d112f1d315a861268f997d}
+      \strng{authornamehash}{879c085907d112f1d315a861268f997d}
+      \strng{authorfullhash}{a369b4b077c15ee1f53dc4f64f9f8a6a}
+      \strng{authorfullhashraw}{a369b4b077c15ee1f53dc4f64f9f8a6a}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{060503}
+      \field{journaltitle}{Physical Review Letters}
+      \field{number}{6}
+      \field{title}{Quantum Simulation of the {Klein} Paradox with Trapped Ions}
+      \field{volume}{106}
+      \field{year}{2011}
+      \verb{doi}
+      \verb 10.1103/PhysRevLett.106.060503
+      \endverb
+    \endentry
+    \entry{Katsnelson2006}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=eb6a3b4aee268fafb2eccc66354b9859}{%
+           family={Katsnelson},
+           familyi={K\bibinitperiod},
+           given={Mikhail\bibnamedelima Iosifovich},
+           giveni={M\bibinitperiod\bibinitdelim I\bibinitperiod}}}%
+        {{hash=aacbe127bd637ac76dd94615c2fb185b}{%
+           family={Novoselov},
+           familyi={N\bibinitperiod},
+           given={Konstantin\bibnamedelima Sergeevich},
+           giveni={K\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=5cbe4a5c799c2ce2f9f6b5973570fd66}{%
+           family={Geim},
+           familyi={G\bibinitperiod},
+           given={Andre\bibnamedelima Konstantin},
+           giveni={A\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+      }
+      \strng{namehash}{f8e579f4aba0a9a44b5950cb8f190bb9}
+      \strng{fullhash}{f8e579f4aba0a9a44b5950cb8f190bb9}
+      \strng{fullhashraw}{f8e579f4aba0a9a44b5950cb8f190bb9}
+      \strng{bibnamehash}{f8e579f4aba0a9a44b5950cb8f190bb9}
+      \strng{authorbibnamehash}{f8e579f4aba0a9a44b5950cb8f190bb9}
+      \strng{authornamehash}{f8e579f4aba0a9a44b5950cb8f190bb9}
+      \strng{authorfullhash}{f8e579f4aba0a9a44b5950cb8f190bb9}
+      \strng{authorfullhashraw}{f8e579f4aba0a9a44b5950cb8f190bb9}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Physics}
+      \field{number}{9}
+      \field{title}{Chiral Tunnelling and the Klein Paradox in Graphene}
+      \field{volume}{2}
+      \field{year}{2006}
+      \field{pages}{620\bibrangedash 625}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1038/nphys384
+      \endverb
+    \endentry
+    \entry{YoungKim2009}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=dbe2899f6ae9743424bd013f97cd1801}{%
+           family={Young},
+           familyi={Y\bibinitperiod},
+           given={Andrea\bibnamedelima F.},
+           giveni={A\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=7940934ee2fdd46ec4a3e00a6230f881}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={Philip},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{0c8d13001ca9f1c41ad812ee7b3a2b8d}
+      \strng{fullhash}{0c8d13001ca9f1c41ad812ee7b3a2b8d}
+      \strng{fullhashraw}{0c8d13001ca9f1c41ad812ee7b3a2b8d}
+      \strng{bibnamehash}{0c8d13001ca9f1c41ad812ee7b3a2b8d}
+      \strng{authorbibnamehash}{0c8d13001ca9f1c41ad812ee7b3a2b8d}
+      \strng{authornamehash}{0c8d13001ca9f1c41ad812ee7b3a2b8d}
+      \strng{authorfullhash}{0c8d13001ca9f1c41ad812ee7b3a2b8d}
+      \strng{authorfullhashraw}{0c8d13001ca9f1c41ad812ee7b3a2b8d}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Physics}
+      \field{title}{Quantum Interference and Klein Tunnelling in Graphene Heterojunctions}
+      \field{volume}{5}
+      \field{year}{2009}
+      \field{pages}{222\bibrangedash 226}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1038/nphys1198
+      \endverb
+    \endentry
+    \entry{Stander2009}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=b1838142d65a51fe549cc682798023ea}{%
+           family={Stander},
+           familyi={S\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod}}}%
+        {{hash=31d540717987f0ba5b30ee560ff2e3a4}{%
+           family={Huard},
+           familyi={H\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod}}}%
+        {{hash=005541dcc5b2a89236cb266605bcbdd9}{%
+           family={Goldhaber-Gordon},
+           familyi={G\bibinithyphendelim G\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{45ae904519c1783071e4bf3bec337d52}
+      \strng{fullhash}{45ae904519c1783071e4bf3bec337d52}
+      \strng{fullhashraw}{45ae904519c1783071e4bf3bec337d52}
+      \strng{bibnamehash}{45ae904519c1783071e4bf3bec337d52}
+      \strng{authorbibnamehash}{45ae904519c1783071e4bf3bec337d52}
+      \strng{authornamehash}{45ae904519c1783071e4bf3bec337d52}
+      \strng{authorfullhash}{45ae904519c1783071e4bf3bec337d52}
+      \strng{authorfullhashraw}{45ae904519c1783071e4bf3bec337d52}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{026807}
+      \field{journaltitle}{Physical Review Letters}
+      \field{title}{Evidence for Klein Tunneling in Graphene p--n Junctions}
+      \field{volume}{102}
+      \field{year}{2009}
+      \verb{doi}
+      \verb 10.1103/PhysRevLett.102.026807
+      \endverb
+    \endentry
+    \entry{Sauter1931}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=8fdb8e55d00eb9f602a1e2edfabe5702}{%
+           family={Sauter},
+           familyi={S\bibinitperiod},
+           given={Fritz},
+           giveni={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{8fdb8e55d00eb9f602a1e2edfabe5702}
+      \strng{fullhash}{8fdb8e55d00eb9f602a1e2edfabe5702}
+      \strng{fullhashraw}{8fdb8e55d00eb9f602a1e2edfabe5702}
+      \strng{bibnamehash}{8fdb8e55d00eb9f602a1e2edfabe5702}
+      \strng{authorbibnamehash}{8fdb8e55d00eb9f602a1e2edfabe5702}
+      \strng{authornamehash}{8fdb8e55d00eb9f602a1e2edfabe5702}
+      \strng{authorfullhash}{8fdb8e55d00eb9f602a1e2edfabe5702}
+      \strng{authorfullhashraw}{8fdb8e55d00eb9f602a1e2edfabe5702}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Zeitschrift für Physik}
+      \field{title}{Über das Verhalten eines Elektrons im homogenen elektrischen Feld nach der relativistischen Theorie Diracs}
+      \field{volume}{69}
+      \field{year}{1931}
+      \field{pages}{742\bibrangedash 764}
+      \range{pages}{23}
+      \verb{doi}
+      \verb 10.1007/BF01339461
+      \endverb
+    \endentry
+    \entry{HansenRavndal1981}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=0b22c32add9367f01096dac1564673c3}{%
+           family={Hansen},
+           familyi={H\bibinitperiod},
+           given={Alex},
+           giveni={A\bibinitperiod}}}%
+        {{hash=77f62f2c3c5e5594b3eb31e67fd7c6cb}{%
+           family={Ravndal},
+           familyi={R\bibinitperiod},
+           given={Finn},
+           giveni={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{75b58c37f0d8298e414748b252e4665b}
+      \strng{fullhash}{75b58c37f0d8298e414748b252e4665b}
+      \strng{fullhashraw}{75b58c37f0d8298e414748b252e4665b}
+      \strng{bibnamehash}{75b58c37f0d8298e414748b252e4665b}
+      \strng{authorbibnamehash}{75b58c37f0d8298e414748b252e4665b}
+      \strng{authornamehash}{75b58c37f0d8298e414748b252e4665b}
+      \strng{authorfullhash}{75b58c37f0d8298e414748b252e4665b}
+      \strng{authorfullhashraw}{75b58c37f0d8298e414748b252e4665b}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physica Scripta}
+      \field{number}{6}
+      \field{title}{Klein's Paradox and Its Resolution}
+      \field{volume}{23}
+      \field{year}{1981}
+      \field{pages}{1036\bibrangedash 1042}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1088/0031-8949/23/6/002
+      \endverb
+    \endentry
+    \entry{Holstein1998}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=df1ada6900687d0d493d532681e2e20e}{%
+           family={Holstein},
+           familyi={H\bibinitperiod},
+           given={Barry\bibnamedelima R.},
+           giveni={B\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+      }
+      \strng{namehash}{df1ada6900687d0d493d532681e2e20e}
+      \strng{fullhash}{df1ada6900687d0d493d532681e2e20e}
+      \strng{fullhashraw}{df1ada6900687d0d493d532681e2e20e}
+      \strng{bibnamehash}{df1ada6900687d0d493d532681e2e20e}
+      \strng{authorbibnamehash}{df1ada6900687d0d493d532681e2e20e}
+      \strng{authornamehash}{df1ada6900687d0d493d532681e2e20e}
+      \strng{authorfullhash}{df1ada6900687d0d493d532681e2e20e}
+      \strng{authorfullhashraw}{df1ada6900687d0d493d532681e2e20e}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{American Journal of Physics}
+      \field{number}{6}
+      \field{title}{Klein's Paradox}
+      \field{volume}{66}
+      \field{year}{1998}
+      \field{pages}{507\bibrangedash 512}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1119/1.18891
+      \endverb
+    \endentry
+    \entry{Krekora2004}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=22527b2f750caf8e91ac706cc3a8af3b}{%
+           family={Krekora},
+           familyi={K\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod}}}%
+        {{hash=c5a52960b51aeb081d5e685d5ff104d3}{%
+           family={Su},
+           familyi={S\bibinitperiod},
+           given={Q.},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=fb3ed90a630b67146eb5a3c513d1ed54}{%
+           family={Grobe},
+           familyi={G\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{6a40c0637d08ca6741c87e4f902fa009}
+      \strng{fullhash}{6a40c0637d08ca6741c87e4f902fa009}
+      \strng{fullhashraw}{6a40c0637d08ca6741c87e4f902fa009}
+      \strng{bibnamehash}{6a40c0637d08ca6741c87e4f902fa009}
+      \strng{authorbibnamehash}{6a40c0637d08ca6741c87e4f902fa009}
+      \strng{authornamehash}{6a40c0637d08ca6741c87e4f902fa009}
+      \strng{authorfullhash}{6a40c0637d08ca6741c87e4f902fa009}
+      \strng{authorfullhashraw}{6a40c0637d08ca6741c87e4f902fa009}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{040406}
+      \field{journaltitle}{Physical Review Letters}
+      \field{number}{4}
+      \field{title}{Klein Paradox in Spatial and Temporal Resolution}
+      \field{volume}{92}
+      \field{year}{2004}
+      \verb{doi}
+      \verb 10.1103/PhysRevLett.92.040406
+      \endverb
+    \endentry
+    \entry{GreinerStrongFields1985}{book}{}{}
+      \name{author}{3}{}{%
+        {{hash=d51b4fc65f0446833f6a69fc1ef5bbcd}{%
+           family={Greiner},
+           familyi={G\bibinitperiod},
+           given={Walter},
+           giveni={W\bibinitperiod}}}%
+        {{hash=406989c578ffe44598bd7ddae3621487}{%
+           family={Müller},
+           familyi={M\bibinitperiod},
+           given={Berndt},
+           giveni={B\bibinitperiod}}}%
+        {{hash=0a97e0b33bfb2ac194ed9a0f290b73b2}{%
+           family={Rafelski},
+           familyi={R\bibinitperiod},
+           given={Johann},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Berlin}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{01939ef781f8f76fda7af8c2db89ad14}
+      \strng{fullhash}{01939ef781f8f76fda7af8c2db89ad14}
+      \strng{fullhashraw}{01939ef781f8f76fda7af8c2db89ad14}
+      \strng{bibnamehash}{01939ef781f8f76fda7af8c2db89ad14}
+      \strng{authorbibnamehash}{01939ef781f8f76fda7af8c2db89ad14}
+      \strng{authornamehash}{01939ef781f8f76fda7af8c2db89ad14}
+      \strng{authorfullhash}{01939ef781f8f76fda7af8c2db89ad14}
+      \strng{authorfullhashraw}{01939ef781f8f76fda7af8c2db89ad14}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Quantum Electrodynamics of Strong Fields: With an Introduction into Modern Relativistic Quantum Mechanics}
+      \field{year}{1985}
+      \verb{doi}
+      \verb 10.1007/978-3-642-82272-8
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

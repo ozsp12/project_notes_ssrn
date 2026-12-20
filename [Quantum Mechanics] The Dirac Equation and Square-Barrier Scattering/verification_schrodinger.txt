@@ -1,0 +1,1 @@
+Figure data: figures/schrodinger_tunneling_exact.dat; E=0.6; V0=1.0; L=1.5; R=0.767854813594; T=0.232145186406; R+T=1; interface continuity PASS

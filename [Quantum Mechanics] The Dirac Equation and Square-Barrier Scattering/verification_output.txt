@@ -1,0 +1,7 @@
+PASS: 4x4 matching vs closed transmission
+Max |T_direct-T_closed|=2.096e-15; max |R+T-1|=1.332e-15
+Klein and positive-energy resonances: 1.679119, 2.552028, 5.447972, 6.320881, 7.296908, 8.306502, 9.330625
+Evanescent upper threshold: T(5)=0.142857142857=1/7
+Dirac well shifts: -0.018994392, -0.016015073, -0.011196681, -0.004903201
+Schrodinger well energies: -0.018995358, -0.016013401, -0.011173994, -0.004827392
+PASS: resonances, gap threshold, and bound-state spectra
