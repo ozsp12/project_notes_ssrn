@@ -1,9 +1,7 @@
 % !TeX program = pdflatex
 \documentclass[11pt,a4paper]{article}
-\usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{amsmath,amssymb,amsthm}
-\usepackage{mathpazo}
 \usepackage{microtype}
 \usepackage[a4paper,margin=2.5cm,headheight=14pt]{geometry}
 \usepackage{booktabs,array,tabularx,longtable}
@@ -36,7 +34,7 @@
 \numberwithin{equation}{section}
 \newcommand{\support}{\mathcal{S}}
 \newcommand{\ORCID}{\href{https://orcid.org/0000-0003-2231-517X}{0000-0003-2231-517X}}
-% AuthorEmail may be added after the address is confirmed.
+\newcommand{\AuthorEmail}{\href{mailto:olsp@if.ufrj.br}{olsp@if.ufrj.br}}
 \allowdisplaybreaks[2]
 \clubpenalty=500
 \widowpenalty=500
@@ -62,9 +60,10 @@
 
 \title{\textbf{Kolmogorov Means and Diversity Indices}\\[4pt]
 \large From the Herfindahl--Hirschman Index to R\'enyi Entropy. Lecture Notes}
-\author{Osvaldo L. Santos-Pereira\thanks{ORCID: \ORCID.}\\[2pt]
-\small Instituto de F\'isica, Universidade Federal do Rio de Janeiro, Rio de Janeiro, Brazil}
-\date{December 2026}
+\author{Osvaldo L. Santos-Pereira\\[2pt]
+\small Instituto de F\'isica, Universidade Federal do Rio de Janeiro, Rio de Janeiro, Brazil\\[3pt]
+\small ORCID: \ORCID \qquad E-mail: \AuthorEmail}
+\date{}
 
 \begin{document}
 \maketitle
@@ -75,10 +74,6 @@ These lecture notes develop, step by step, the quasi-arithmetic mean introduced 
 
 \medskip
 \noindent\textbf{Keywords:} quasi-arithmetic mean; Kolmogorov--Nagumo mean; power mean; Herfindahl--Hirschman index; Simpson index; Gini--Simpson index; index of qualitative variation; Shannon entropy; R\'enyi entropy; Hill numbers; effective number of classes.
-
-\noindent\textbf{Journal of Economic Literature classification:} C43, L11.
-
-\noindent\textbf{Mathematics Subject Classification (2020):} 26E60, 94A17, 92D40.
 
 \clearpage
 {\small\setlength{\parskip}{2.2pt}\tableofcontents}
@@ -96,7 +91,7 @@ The purpose of these notes is to connect the two themes slowly, with every step 
 A single distribution of four shares serves as a running example, introduced in Section~\ref{sec:variability}. It may describe market shares or relative species abundances. Elementary results are proved in detail, with references for longer characterisation theorems.
 
 % =====================================================================
-\needspace{\baselineskip}
+\needspace{16pt}
 \section{The Kolmogorov mean}\label{sec:kolmogorov}
 
 This section introduces the construction, proves that it is well defined, and establishes the two properties that any reasonable mean should have: it lies between the smallest and the largest value, and it grows when any of the values grows. We also show that the generating function is fixed only up to an affine change, and introduce weights.
@@ -573,7 +568,7 @@ M_{q-1}(\p;\p)=\left(\sum_{i\in\support}p_i\cdot p_i^{\,q-1}\right)^{1/(q-1)}=\l
 \end{equation}
 Taking the reciprocal changes the sign of the exponent, $1/(q-1)\to-1/(q-1)=1/(1-q)$, so that
 \begin{equation}\label{eq:hill}
-  \boxed{\;D_q(\p)=\left(\sum_{i\in\support}p_i^{\,q}\right)^{1/(1-q)},\qquad q\ne1.\;}
+  D_q(\p)=\left(\sum_{i\in\support}p_i^{\,q}\right)^{1/(1-q)},\qquad q\ne1.
 \end{equation}
 These numbers are often called \emph{Hill numbers}. For nonnegative orders, increasing $q$ increases the emphasis on common classes. Hill numbers of negative order emphasise rare classes and exceed the number of occupied classes unless the shares on the support are equal.
 
@@ -738,11 +733,23 @@ Rarest class & $D_{-\infty}=1/\min_{i\in\support}p_i$ & $1/M_{-\infty}(\p;\p)$ &
 Three facts organise the table. A diversity is the reciprocal of a typical share, and the choice of power mean is the choice of order $q$. The power mean inequality orders the diversities, from the rarest occupied class at $q=-\infty$, through the number of occupied classes at $q=0$, to the dominant class at $q=+\infty$, and both extremes and intermediate orders describe different aspects of the share distribution. The logarithm of a diversity is an entropy, and the same quantity is a Kolmogorov mean of surprisals; the two descriptions are related by the change of variable $p=\e^{-I}$. The normalised indices $V$ and $J$, which satisfy the requirements of an index of qualitative variation, are rescaled functions of $D_2$ and $D_1$.
 
 \pagebreak
-\fancypagestyle{summaryandexercises}{\fancyhead[R]{\small Sections~\ref{sec:summary} and~\ref{sec:exercises}}}
-\thispagestyle{summaryandexercises}
+\fancypagestyle{summaryrefs}{\fancyhead[R]{\small Section~\ref{sec:summary} and References}}
+\thispagestyle{summaryrefs}
 Several topics are left out of these notes. Diversity that accounts for similarity between classes is treated by \citet{leinster2012} and \citet{leinster2021}. The estimation of $D_q$ from a finite sample, where the plug-in estimator is biased, and the decomposition of diversity into components within and between groups, are discussed by \citet{jost2006} and in the references given there.
 
+\setlength{\bibsep}{5pt plus 1.2pt minus 0.8pt}
+\renewcommand{\bibsection}{\section*{References}\markboth{References}{}\addcontentsline{toc}{section}{References}}
+\bibliographystyle{plainnat}
+\bibliography{kolmogorov_references_v4}
+
+\appendix
+\renewcommand{\sectionmark}[1]{\markboth{Appendix \thesection}{}}
+\makeatletter
+\renewcommand{\@seccntformat}[1]{Appendix~\csname the#1\endcsname\quad}
+\makeatother
 \section{Exercises with solutions}\label{sec:exercises}
+\fancypagestyle{refsandappendix}{\fancyhead[R]{\small References and Appendix~\ref{sec:exercises}}}
+\thispagestyle{refsandappendix}
 The following exercises develop the main identities in settings different from the running example. Each solution follows its statement.
 
 \begin{exercise}[Weighted geometric mean and block substitution]
@@ -821,9 +828,9 @@ For $w_i\ge0$ with $\sum_i w_i=1$ and arbitrary real $u$, the definition gives
 The same law holds for the arithmetic mean. This calculation illustrates the condition used in the broader characterisation discussed in Section~\ref{sec:renyi}.
 \end{solution}
 
-\section*{Glossary of symbols}
-\markboth{Glossary}{}
-\addcontentsline{toc}{section}{Glossary of symbols}
+\section{Glossary of symbols}\label{sec:glossary}
+\fancypagestyle{bothappendices}{\fancyhead[R]{\small Appendices~\ref{sec:exercises} and~\ref{sec:glossary}}}
+\thispagestyle{bothappendices}
 \begingroup\renewcommand{\arraystretch}{1.25}
 \setlength{\LTpre}{0pt}
 \setlength{\LTpost}{0pt}
@@ -862,8 +869,4 @@ $\psi$ & Change of variable from surprisal to probability.\\
 $a\otimes b$ & Independent product of two probability distributions.\\
 \end{longtable}
 \endgroup
-\setlength{\bibsep}{5pt plus 1.2pt minus 0.8pt}
-\renewcommand{\bibsection}{\section*{References}\markboth{References}{}\addcontentsline{toc}{section}{References}}
-\bibliographystyle{plainnat}
-\bibliography{kolmogorov_references_v4}
 \end{document}
