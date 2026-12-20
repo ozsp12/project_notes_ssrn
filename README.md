@@ -26,6 +26,7 @@ Manuscripts may be revised as the research develops. The corresponding SSRN reco
 10. [Special Relativity — Derivation of the Lorentz Transformations from the Wave Operator](%5BSpecial%20Relativity%5D%20Derivation%20of%20the%20Lorentz%20Transformations%20from%20the%20Wave%20Operator/) — [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7778759)
 11. [Analysis — Diagonal Minimizers of Posynomials under Weighted Geometric-Mean Constraints (V07)](%5BAnalysis%5D%20Bounded%20Product%20Inequalities/) — [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826941)
 12. [Analysis — Multiplicative Inequalities and Extremal Bounds for Real-Rooted Polynomials (expanded)](%5BAnalysis%5D%20Multiplicative%20Inequalities%20and%20Extremal%20Bounds%20for%20Real-Rooted%20Polynomials/)
+13. [Information Theory — Kolmogorov Means and Diversity Indices](%5BInformation%20Theory%5D%20Kolmogorov%20Means%20and%20Diversity%20Indices/)
 
 ## Citation and reuse
 

@@ -1,0 +1,869 @@
+% !TeX program = pdflatex
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathpazo}
+\usepackage{microtype}
+\usepackage[a4paper,margin=2.5cm,headheight=14pt]{geometry}
+\usepackage{booktabs,array,tabularx,longtable}
+\usepackage{fancyhdr}
+\usepackage{mathtools}
+\usepackage{graphicx}
+\usepackage{needspace}
+\usepackage[round,authoryear]{natbib}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Kolmogorov Means and Diversity Indices: From the Herfindahl-Hirschman Index to Renyi Entropy},
+  pdfauthor={Osvaldo L. Santos-Pereira},
+  pdfkeywords={quasi-arithmetic mean, Kolmogorov-Nagumo mean, power mean, Herfindahl-Hirschman index, Simpson index, Gini-Simpson index, index of qualitative variation, Shannon entropy, Renyi entropy, Hill numbers, effective number, diversity}
+}
+
+\linespread{1.08}
+\setlength{\parskip}{4pt plus 3pt minus 1pt}
+\setlength{\parindent}{0pt}
+\flushbottom
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Kolmogorov Means and Diversity Indices}
+\fancyhead[R]{\small\nouppercase{\leftmark}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\sectionmark}[1]{\markboth{Section \thesection}{}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\thepage}\renewcommand{\headrulewidth}{0pt}\renewcommand{\footrulewidth}{0.4pt}}
+\numberwithin{equation}{section}
+\newcommand{\support}{\mathcal{S}}
+\newcommand{\ORCID}{\href{https://orcid.org/0000-0003-2231-517X}{0000-0003-2231-517X}}
+% AuthorEmail may be added after the address is confirmed.
+\allowdisplaybreaks[2]
+\clubpenalty=500
+\widowpenalty=500
+
+\theoremstyle{plain}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}[proposition]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newtheorem{example}{Example}
+\newtheorem{exercise}{Exercise}
+\newenvironment{solution}{\par\noindent\textit{Solution.}\ }{\par\bigskip}
+
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\e}{\mathrm{e}}
+\newcommand{\x}{\mathbf{x}}
+\newcommand{\w}{\mathbf{w}}
+\newcommand{\p}{\mathbf{p}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{doi:#1}}}
+
+\title{\textbf{Kolmogorov Means and Diversity Indices}\\[4pt]
+\large From the Herfindahl--Hirschman Index to R\'enyi Entropy. Lecture Notes}
+\author{Osvaldo L. Santos-Pereira\thanks{ORCID: \ORCID.}\\[2pt]
+\small Instituto de F\'isica, Universidade Federal do Rio de Janeiro, Rio de Janeiro, Brazil}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+These lecture notes develop, step by step, the quasi-arithmetic mean introduced by Kolmogorov and Nagumo in 1930 and use it to organise the most common measures of concentration and diversity: the Simpson and Herfindahl--Hirschman index (HHI), the Gini--Simpson index and its normalised form, Shannon entropy, and the R\'enyi entropies. A Kolmogorov mean transforms the data by a continuous, strictly monotone function, takes the ordinary average, and transforms back. Its properties (internality, monotonicity, substitution of partial means, bisymmetry, balancing and the behaviour under a change of variable) all follow from a single identity, which we state once and reuse. The central result is that, for a distribution of shares $p_1,\ldots,p_k$, the diversity of order $q$ is the reciprocal of a typical share, $D_q=1/M_{q-1}(\p;\p)=\bigl(\sum_{i:p_i>0}p_i^{\,q}\bigr)^{1/(1-q)}$ for $q\ne1$, with the continuous extension at $q=1$, where $M_{q-1}(\p;\p)$ is the power mean of order $q-1$ of the positive shares weighted by themselves. The orders $q=0,1,2$ give the number of occupied classes, the exponential of Shannon entropy and the reciprocal of the Herfindahl--Hirschman index. The same quantity arises a second time, as $\ln D_q=H_q$, the Kolmogorov mean of the surprisals $-\ln p_i$ with exponential generator for $q\ne1$ and linear generator for $q=1$; the two constructions are one mean written in two coordinates. A single numerical example runs through the notes so that every new formula can be checked by hand.
+\end{abstract}
+
+\medskip
+\noindent\textbf{Keywords:} quasi-arithmetic mean; Kolmogorov--Nagumo mean; power mean; Herfindahl--Hirschman index; Simpson index; Gini--Simpson index; index of qualitative variation; Shannon entropy; R\'enyi entropy; Hill numbers; effective number of classes.
+
+\noindent\textbf{Journal of Economic Literature classification:} C43, L11.
+
+\noindent\textbf{Mathematics Subject Classification (2020):} 26E60, 94A17, 92D40.
+
+\clearpage
+{\small\setlength{\parskip}{2.2pt}\tableofcontents}
+\clearpage
+
+% =====================================================================
+\section{Introduction}\label{sec:intro}
+
+An average answers a simple question: which single value could stand in for a list of values? The arithmetic mean is the usual answer, but it is not the only reasonable one. The geometric mean is the right answer for growth factors, the harmonic mean for rates over a fixed distance, and the quadratic mean for magnitudes of fluctuations. In 1930 Kolmogorov and Nagumo, working independently, showed that all of these are instances of one construction \citep{kolmogorov1930,nagumo1930}. Choose a continuous, strictly monotone function, apply it to the data, take the arithmetic average of the transformed values and invert the transformation. The generators of these four means are the identity, logarithm, reciprocal and square functions, respectively. Kolmogorov also proved that this construction is the only one compatible with a short list of natural requirements; de Finetti extended the idea from finite lists to probability distributions \citep{definetti1931}, and the theory was consolidated by \citet{hardy1934}, with a second characterisation through bisymmetry by \citet{aczel1948}. \citet{bullen2003} gives a modern reference treatment.
+
+The second theme of these notes comes from economics, ecology, information theory and sociology. Given a population divided into classes (firms in a market, species in a community, symbols in a message, categories of a nominal variable), how concentrated or how diverse is it? \citet{hirschman1945} measured trade concentration by the square root of the sum of squared shares, while \citet{herfindahl1950} used the sum of squared shares for industrial concentration, as Hirschman later explained \citep[p.~761]{hirschman1964}. In ecology and information theory, \citet{simpson1949} reached the same quadratic form as the probability that two individuals drawn at random belong to the same species; \citet{shannon1948} introduced entropy; \citet{renyi1961} generalised it by replacing an arithmetic average with a Kolmogorov mean; \citet{gibbs1962}, \citet{gibbs1975}, \citet{wilcox1973} and \citet{agresti1978} catalogued normalised indices of qualitative variation for the social sciences; and \citet{pielou1966} normalised entropy for ecology. \citet{hill1973} observed that several of these indices belong to one family of ``effective numbers'', and \citet{jost2006} argued that these numbers, not the raw indices, are the proper measures of diversity. \citet{leinster2021} gives a complete axiomatic account.
+
+The purpose of these notes is to connect the two themes slowly, with every step written out. The main observation is that a diversity index is the reciprocal of a typical share, and that ``typical'' means a Kolmogorov mean. Section~\ref{sec:kolmogorov} defines the Kolmogorov mean and proves its basic properties. Section~\ref{sec:classical} derives the classical means, the power means and the inequality that orders them. Section~\ref{sec:structure} collects the structural properties of the mean, all of which follow from one identity, and shows why a tempting normalisation fails. Section~\ref{sec:variability} introduces the measurement of variability, the Simpson and Herfindahl--Hirschman index, its normalised forms and Shannon entropy. Section~\ref{sec:hill} defines the diversity of order $q$ as the reciprocal of a power mean and recovers the indices of Section~\ref{sec:variability} as special orders. Section~\ref{sec:renyi} reaches the same family from information theory, as a Kolmogorov mean of surprisals, and shows that the two routes coincide. Section~\ref{sec:summary} gathers the results in one table.
+
+A single distribution of four shares serves as a running example, introduced in Section~\ref{sec:variability}. It may describe market shares or relative species abundances. Elementary results are proved in detail, with references for longer characterisation theorems.
+
+% =====================================================================
+\needspace{\baselineskip}
+\section{The Kolmogorov mean}\label{sec:kolmogorov}
+
+This section introduces the construction, proves that it is well defined, and establishes the two properties that any reasonable mean should have: it lies between the smallest and the largest value, and it grows when any of the values grows. We also show that the generating function is fixed only up to an affine change, and introduce weights.
+
+\subsection{Transform, average, transform back}
+
+Before the formal definition, consider two numbers, $x_1=1$ and $x_2=4$. Their arithmetic mean is $2.5$. Now take logarithms first: $\ln 1=0$ and $\ln 4\approx1.386$. The average of the logarithms is $0.693$, and exponentiating gives $\e^{0.693}=2$. This is the geometric mean, $\sqrt{1\cdot4}=2$. If instead we take reciprocals, $1/1=1$ and $1/4=0.25$, average them to obtain $0.625$, and take the reciprocal again, we get $1.6$, the harmonic mean. In each case we changed the scale on which the averaging takes place, averaged on that scale, and returned to the original scale. The Kolmogorov mean is this procedure with an arbitrary scale.
+
+\subsection{Definition}
+
+Let $I\subseteq\R$ be an interval, and let $f\colon I\to\R$ be continuous and injective. Since $I$ is an interval and $f$ is continuous, the image $f(I)$ is also an interval, by the intermediate value theorem. Since $f$ is injective, it has an inverse $f^{-1}\colon f(I)\to I$.
+
+\begin{definition}[Kolmogorov mean]\label{def:kolmogorov}
+For $n\ge1$ and $x_1,\ldots,x_n\in I$, the \emph{Kolmogorov mean generated by $f$} is
+\begin{equation}\label{eq:def}
+  M_f(x_1,\ldots,x_n)=f^{-1}\!\left(\frac{f(x_1)+f(x_2)+\cdots+f(x_n)}{n}\right).
+\end{equation}
+It is also called the \emph{quasi-arithmetic mean}, the \emph{Kolmogorov--Nagumo mean} or the \emph{$f$-mean}, and $f$ is called its \emph{generator}.
+\end{definition}
+
+The definition makes sense only if the average inside the parentheses lies in $f(I)$, the domain of $f^{-1}$. It does: the numbers $f(x_1),\ldots,f(x_n)$ belong to the interval $f(I)$, and an average of points of an interval lies between the smallest and the largest of them, hence in the interval. Two properties are immediate from \eqref{eq:def}. The mean does not depend on the order of the arguments (\emph{symmetry}), and if all arguments are equal to $x$ the mean is $x$ (\emph{reflexivity}), since $f^{-1}(f(x))=x$.
+
+We shall use one consequence of \eqref{eq:def} so often that it deserves a name. Applying $f$ to both sides gives
+\begin{equation}\label{eq:key}
+  f\bigl(M_f(x_1,\ldots,x_n)\bigr)=\frac{f(x_1)+\cdots+f(x_n)}{n}.
+\end{equation}
+We call \eqref{eq:key} the \emph{key identity}: on the scale of $f$, the Kolmogorov mean is an ordinary average. Almost every property in Section~\ref{sec:structure} is a two-line consequence of it.
+
+\subsection{Monotone generators and the first two properties}
+
+The next lemma shows that the generators described as ``continuous and injective'' are exactly those described as ``continuous and strictly monotone''.
+
+\begin{lemma}\label{lem:monotone}
+A continuous injective function on an interval is strictly monotone.
+\end{lemma}
+
+\begin{proof}
+Suppose $f$ is continuous and injective on $I$ but not strictly monotone. Then there are three points $a<b<c$ in $I$ such that $f(b)$ does not lie between $f(a)$ and $f(c)$; if every ordered triple kept $f(b)$ between $f(a)$ and $f(c)$, the function would preserve or reverse order throughout. Indeed, in the ordered union of any two pairs of distinct points, consecutive differences of the function values must all have the same sign by the triple condition, so the two pairs have the same orientation. Suppose, for definiteness, that $f(b)>\max\{f(a),f(c)\}$; the other case is symmetric. Choose a value $y$ with $\max\{f(a),f(c)\}<y<f(b)$. By the intermediate value theorem there is $s\in(a,b)$ with $f(s)=y$ and there is $t\in(b,c)$ with $f(t)=y$. Since $s\ne t$, this contradicts injectivity.
+\end{proof}
+
+So $f$ is either strictly increasing or strictly decreasing, and the same is true of $f^{-1}$, in the same direction.
+
+\begin{proposition}[Internality]\label{prop:internal}
+For all $x_1,\ldots,x_n\in I$,
+\begin{equation}\label{eq:internal}
+  \min_{1\le i\le n}x_i\;\le\;M_f(x_1,\ldots,x_n)\;\le\;\max_{1\le i\le n}x_i .
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Write $x_{\min}=\min_i x_i$ and $x_{\max}=\max_i x_i$. Suppose first that $f$ is increasing. Then $f(x_{\min})\le f(x_i)\le f(x_{\max})$ for every $i$. Averaging these $n$ inequalities gives
+\begin{equation}\label{eq:derivation-01}
+  f(x_{\min})\le\frac{f(x_1)+\cdots+f(x_n)}{n}\le f(x_{\max}).
+\end{equation}
+Applying the increasing function $f^{-1}$ keeps the inequalities in the same direction and gives $x_{\min}\le M_f\le x_{\max}$. If $f$ is decreasing, the first inequalities become $f(x_{\max})\le f(x_i)\le f(x_{\min})$, the average lies between $f(x_{\max})$ and $f(x_{\min})$, and applying the decreasing function $f^{-1}$ reverses the inequalities a second time. The result is again $x_{\min}\le M_f\le x_{\max}$.
+\end{proof}
+
+\begin{proposition}[Monotonicity]\label{prop:monotone}
+If $x_i\le y_i$ for every $i$, then $M_f(x_1,\ldots,x_n)\le M_f(y_1,\ldots,y_n)$, with strict inequality when $x_i<y_i$ for at least one $i$. This holds whether $f$ is increasing or decreasing.
+\end{proposition}
+
+\begin{proof}
+If $f$ is increasing, then $f(x_i)\le f(y_i)$ for every $i$. Averaging preserves the inequality and the average on the left is strictly smaller if any of the individual inequalities is strict. Applying the increasing inverse $f^{-1}$ gives the assertion. If $f$ is decreasing, both $f$ and its inverse reverse the inequality, so the conclusion is the same.
+\end{proof}
+
+The direction of $f$ therefore plays no role in the mean. The next result shows that the generator is determined only up to an affine change.
+
+\begin{proposition}[Affine changes of the generator]\label{prop:affine}
+For real constants $\alpha\ne0$ and $\beta$, the functions $f$ and $g=\alpha f+\beta$ generate the same mean, $M_g=M_f$.
+\end{proposition}
+
+\begin{proof}
+The inverse of $g$ is $g^{-1}(y)=f^{-1}((y-\beta)/\alpha)$. The average of the $g(x_i)$ is $\alpha A_f+\beta$, where $A_f$ is the average of the $f(x_i)$. Therefore
+\begingroup
+\thickmuskip=3mu
+\begin{equation}\label{eq:derivation-02}
+M_g(x_1,\ldots,x_n)=g^{-1}(\alpha A_f+\beta)=f^{-1}\!\left(\frac{\alpha A_f+\beta-\beta}{\alpha}\right)=f^{-1}(A_f)=M_f(x_1,\ldots,x_n).\,\text{\qedhere}
+\end{equation}
+\endgroup
+\end{proof}
+
+In particular, we can always take an increasing generator. If $f$ is decreasing, $-f$ is increasing and generates the same mean.
+
+\subsection{Weights}
+
+In the applications of Sections~\ref{sec:hill} and~\ref{sec:renyi} the values do not count equally. Let $w_1,\ldots,w_n$ be weights with $w_i\ge0$ and $w_1+\cdots+w_n=1$, and write $\x=(x_1,\ldots,x_n)$ and $\w=(w_1,\ldots,w_n)$. The \emph{weighted Kolmogorov mean} is
+\begin{equation}\label{eq:weighted}
+ M_f(\x;\w)=f^{-1}\!\left(\sum_{i=1}^{n}w_if(x_i)\right).
+\end{equation}
+With $w_i=1/n$ for every $i$ it reduces to \eqref{eq:def}. The weighted key identity reads $f(M_f(\x;\w))=\sum_i w_i f(x_i)$, and the three propositions above hold for weighted means with the same proofs, provided that, in the strict part of Proposition~\ref{prop:monotone}, the argument that changes has positive weight. The identity generator $f(x)=x$ gives the weighted arithmetic mean $M_f(\x;\w)=\sum_i w_i x_i$.
+
+% =====================================================================
+\section{The classical means and the power means}\label{sec:classical}
+
+This section derives the classical means from particular generators, introduces the one-parameter family of power means, computes its limits, and proves the inequality that orders the family. Section~\ref{sec:hill} uses this inequality to order the diversity indices.
+
+\subsection{Four classical means}
+
+We use two numbers $x_1,x_2$ for the display, but the passage to $n$ numbers only replaces $\tfrac12$ by $\tfrac1n$.
+
+\emph{Arithmetic mean.} Take $f(x)=\alpha x$ on $I=\R$, with $\alpha\ne0$. Then $f^{-1}(y)=y/\alpha$ and
+\begin{equation}\label{eq:derivation-03}
+ M_f(x_1,x_2)=\frac{1}{\alpha}\frac{\alpha x_1+\alpha x_2}{2}=\frac{x_1+x_2}{2}.
+\end{equation}
+The constant $\alpha$ cancels, as Proposition~\ref{prop:affine} predicts.
+
+\emph{Geometric mean.} Take $f(x)=\ln x$ on $I=(0,\infty)$, so that all values are positive. Then $f^{-1}(y)=\e^y$ and
+\begin{equation}\label{eq:derivation-04}
+ M_f(x_1,x_2)=\exp\!\left(\frac{\ln x_1+\ln x_2}{2}\right)=\exp\!\left(\tfrac12\ln(x_1x_2)\right)=\sqrt{x_1x_2}.
+\end{equation}
+
+\emph{Quadratic mean.} Take $f(x)=x^2$. Since this function is injective only on a half-line, we take $I=[0,\infty)$, where $f^{-1}(y)=\sqrt y$. The result is the root mean square,
+\begin{equation}\label{eq:derivation-05}
+ M_f(x_1,x_2)=\sqrt{\frac{x_1^2+x_2^2}{2}}.
+\end{equation}
+
+\emph{Harmonic mean.} Take $f(x)=1/x$ on $I=(0,\infty)$. Since $f^{-1}(y)=1/y$, the function is its own inverse, and
+\begin{equation}\label{eq:derivation-06}
+ M_f(x_1,x_2)=\frac{1}{\frac12(1/x_1+1/x_2)}=\frac{2x_1x_2}{x_1+x_2}.
+\end{equation}
+
+\begin{example}\label{ex:fourmeans}
+For $x_1=1$ and $x_2=4$ the four means are
+\begin{equation}\label{eq:derivation-07}
+ \text{harmonic }1.6\ \le\ \text{geometric }2\ \le\ \text{arithmetic }2.5\ \le\ \text{quadratic }\sqrt{8.5}\approx2.915.
+\end{equation}
+All four lie in $[1,4]$, as internality requires, and they appear in a definite order. Proposition~\ref{prop:powerineq} below explains the order.
+\end{example}
+
+\subsection{Power means}
+
+Take $f(x)=x^r$ on $I=(0,\infty)$, with a real parameter $r\ne0$. On $(0,\infty)$ this function is strictly increasing for $r>0$ and strictly decreasing for $r<0$, and its inverse is $f^{-1}(y)=y^{1/r}$. The weighted mean \eqref{eq:weighted} becomes the \emph{power mean of order $r$}, also called the \emph{Minkowski mean} or the \emph{H\"older mean}:
+\begin{equation}\label{eq:power}
+  M_r(\x;\w)=\left(\sum_{i=1}^{n}w_i\,x_i^{\,r}\right)^{1/r},\qquad r\ne0.
+\end{equation}
+The arithmetic, quadratic and harmonic means are the orders $r=1$, $2$ and $-1$. The geometric mean is missing from \eqref{eq:power}, because $r=0$ is excluded. It returns as a limit.
+
+\begin{proposition}[The order zero]\label{prop:order0}
+For positive $x_1,\ldots,x_n$ and weights $\w$,
+\begin{equation}\label{eq:order0}
+  \lim_{r\to0}M_r(\x;\w)=\prod_{i=1}^{n}x_i^{\,w_i}.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+It is easier to work with the logarithm,
+\begin{equation}\label{eq:derivation-08}
+\ln M_r(\x;\w)=\frac{\ln\bigl(\sum_i w_i x_i^{\,r}\bigr)}{r}.
+\end{equation}
+As $r\to0$, every $x_i^{\,r}\to1$, so the sum tends to $\sum_i w_i=1$ and its logarithm tends to $0$. The denominator also tends to $0$, so we apply l'H\^opital's rule and differentiate numerator and denominator with respect to $r$. Since $\tfrac{d}{dr}x_i^{\,r}=x_i^{\,r}\ln x_i$, the derivative of the numerator is
+\begin{equation}\label{eq:derivation-09}
+\frac{\sum_i w_i x_i^{\,r}\ln x_i}{\sum_i w_i x_i^{\,r}},
+\end{equation}
+and the derivative of the denominator is $1$. At $r=0$ the numerator's derivative equals $\sum_i w_i\ln x_i$, because the denominator inside it equals $1$. Hence $\ln M_r\to\sum_i w_i\ln x_i=\ln\prod_i x_i^{\,w_i}$, and exponentiating gives \eqref{eq:order0}.
+\end{proof}
+
+We therefore define $M_0(\x;\w)=\prod_i x_i^{\,w_i}$, the weighted geometric mean. It is the Kolmogorov mean generated by $\ln x$, and with this definition $r\mapsto M_r$ is continuous at $0$.
+
+\begin{proposition}[The orders $\pm\infty$]\label{prop:orderinf}
+Suppose every weight is positive. Then $M_r(\x;\w)\to\max_i x_i$ as $r\to+\infty$, and $M_r(\x;\w)\to\min_i x_i$ as $r\to-\infty$.
+\end{proposition}
+
+\begin{proof}
+Let $x_j$ be a largest value and let $r>0$. Every term of the sum $\sum_i w_ix_i^{\,r}$ is at most $w_i x_j^{\,r}$, so the sum is at most $x_j^{\,r}$; and the sum is at least its own $j$-th term, $w_jx_j^{\,r}$. Taking the power $1/r$, which preserves order for $r>0$, we obtain
+\begin{equation}\label{eq:derivation-10}
+w_j^{1/r}\,x_j\;\le\;M_r(\x;\w)\;\le\;x_j .
+\end{equation}
+As $r\to+\infty$, $w_j^{1/r}\to1$ because $w_j>0$, and the lower bound tends to $x_j$. For $r\to-\infty$ apply this result to the reciprocals $1/x_i$, using $M_{r}(\x;\w)=1/M_{-r}(1/\x;\w)$, which follows directly from \eqref{eq:power}: the largest reciprocal is the reciprocal of the smallest value.
+\end{proof}
+
+We write $M_{+\infty}=\max_i x_i$ and $M_{-\infty}=\min_i x_i$.
+
+\begin{proposition}[Power mean inequality]\label{prop:powerineq}
+For positive values and nonnegative weights, $r<s$ implies $M_r(\x;\w)\le M_s(\x;\w)$. Equality holds if and only if all values with positive weight are equal.
+\end{proposition}
+
+\begin{proof}
+We use Jensen's inequality: if $\varphi$ is convex, then $\varphi\bigl(\sum_iw_it_i\bigr)\le\sum_iw_i\varphi(t_i)$, with equality for a strictly convex $\varphi$ only when all $t_i$ with positive weight coincide. We treat three cases.
+
+\emph{Case $0<r<s$.} The function $\varphi(t)=t^{s/r}$ is strictly convex on $(0,\infty)$ because $s/r>1$. With $t_i=x_i^{\,r}$, Jensen's inequality gives
+\begin{equation}\label{eq:derivation-11}
+\left(\sum_iw_ix_i^{\,r}\right)^{s/r}\le\sum_iw_ix_i^{\,s}.
+\end{equation}
+Taking the power $1/s>0$ of both sides gives $M_r\le M_s$.
+
+\emph{Case $r=0<s$.} The function $\ln$ is strictly concave, so Jensen's inequality reverses: $\sum_iw_i\ln(x_i^{\,s})\le\ln\sum_iw_ix_i^{\,s}$. The left side equals $s\ln M_0$ and the right side equals $s\ln M_s$. Dividing by $s>0$ and exponentiating gives $M_0\le M_s$.
+
+\emph{Cases with $r<0$.} The identity $M_r(\x;\w)=1/M_{-r}(1/\x;\w)$ converts negative orders into positive ones and reverses inequalities. For example, if $r<s<0$, then $0<-s<-r$, so $M_{-s}(1/\x;\w)\le M_{-r}(1/\x;\w)$ by the first case, and taking reciprocals gives $M_r(\x;\w)\le M_s(\x;\w)$. The cases $r<0\le s$ follow by passing through $M_0$.
+\end{proof}
+
+Example~\ref{ex:fourmeans} is the chain $M_{-1}\le M_0\le M_1\le M_2$ for the values $1$ and $4$.
+
+\subsection{A remark on \texorpdfstring{$L^p$}{Lp} spaces}
+
+The power mean is closely related to the norms of Lebesgue spaces, and the relation is exact. Consider the finite set $\{1,\ldots,n\}$ with the probability measure that gives mass $w_i$ to the point $i$, and regard $\x$ as a function on this set. For $r\ge1$, the $L^r$ norm of $\x$ with respect to this measure is
+\begin{equation}\label{eq:derivation-12}
+\lVert\x\rVert_{L^r}=\left(\sum_iw_i\,\lvert x_i\rvert^{r}\right)^{1/r}=M_r(\lvert\x\rvert;\w).
+\end{equation}
+So a power mean of order $r\ge1$ is an $L^r$ norm for a probability measure, and the power mean inequality is the familiar fact that, on a probability space, $\lVert\cdot\rVert_{L^r}\le\lVert\cdot\rVert_{L^s}$ when $r<s$. For $0<r<1$ the same expression is not a norm, since the triangle inequality fails.
+
+On a general measure space, the space $L^p$ with $1\le p<\infty$ consists of the (classes of) measurable functions $g$ with $\int\lvert g\rvert^p<\infty$, and its most important property is completeness: every Cauchy sequence converges, which is the Riesz--Fischer theorem. A second useful property concerns approximation. A subset $S$ of a normed space $A$ is \emph{dense} in $A$ if every neighbourhood of every point of $A$ contains a point of $S$; equivalently, the closure of $S$ is $A$. Simple functions are dense in $L^p$ for $1\le p<\infty$, and so are continuous functions with compact support on $\R^d$ \citep[Chapter~3]{rudin1987}. Density is thus a property of a subset relative to an ambient space, not of a space by itself. None of this is needed in what follows; the link to diversity runs through the power mean alone.
+
+% =====================================================================
+\section{Structural properties}\label{sec:structure}
+
+This section collects the algebraic properties of Kolmogorov means. Most of them are proved by applying $f$ to both sides and using the key identity \eqref{eq:key}, so that a statement about $M_f$ becomes a statement about ordinary averages. Kolmogorov showed that symmetry, reflexivity, continuity, strict monotonicity and the substitution property of Proposition~\ref{prop:substitution} characterise the quasi-arithmetic means \citep{kolmogorov1930}, and Acz\'el gave an alternative characterisation in which bisymmetry (Proposition~\ref{prop:bisym}) plays that role \citep{aczel1948}. The section ends with homogeneity and with a normalisation that looks harmless but breaks the structure.
+
+\subsection{Substitution of a partial mean}
+
+\begin{proposition}[Substitution]\label{prop:substitution}
+Let $m<n$ and let $\mu=M_f(x_1,\ldots,x_m)$ be the mean of the first $m$ values. Then
+\begin{equation}\label{eq:substitution}
+  M_f(x_1,\ldots,x_m,x_{m+1},\ldots,x_n)=M_f(\underbrace{\mu,\ldots,\mu}_{m\text{ times}},x_{m+1},\ldots,x_n).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+By the key identity, $f(\mu)=\tfrac1m\sum_{i=1}^{m}f(x_i)$, so $m\,f(\mu)=\sum_{i=1}^mf(x_i)$. The average inside the right side of \eqref{eq:substitution} is therefore
+\begin{equation}\label{eq:derivation-13}
+\frac{m\,f(\mu)+f(x_{m+1})+\cdots+f(x_n)}{n}=\frac{f(x_1)+\cdots+f(x_n)}{n},
+\end{equation}
+which is the average inside the left side. Equal averages give equal means.
+\end{proof}
+
+In words: any group of values may be averaged in advance, provided that the group's mean is then counted as many times as the group had members.
+
+\subsection{Partition into blocks}\label{sec:blocks}
+
+Suppose $nm$ values are divided into $n$ consecutive blocks of $m$ values each. The $j$-th block is $x_{(j-1)m+1},\ldots,x_{jm}$, and we write $\mu_j$ for its mean.
+
+\begin{proposition}[Partition]\label{prop:partition}
+The mean of all values equals the mean of the block means:
+\begin{equation}\label{eq:partition}
+  M_f(x_1,\ldots,x_{nm})=M_f\bigl(\mu_1,\mu_2,\ldots,\mu_n\bigr),\qquad \mu_j=M_f\bigl(x_{(j-1)m+1},\ldots,x_{jm}\bigr).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+By the key identity, $f(\mu_j)$ is the average of $f$ over block $j$. The average of $f(\mu_1),\ldots,f(\mu_n)$ is then an average of $n$ averages, each over $m$ values. Because the blocks have equal size, this is the average of $f$ over all $nm$ values. Equal averages give equal means.
+\end{proof}
+
+For $m=n=2$ the statement reads $M_f(x_1,x_2,x_3,x_4)=M_f\bigl(M_f(x_1,x_2),M_f(x_3,x_4)\bigr)$. Equal block sizes matter. If block $j$ has $n_j$ members out of $N$, the same argument gives $M_f(x_1,\ldots,x_N)=M_f\bigl(\mu_1,\ldots,\mu_B;\;n_1/N,\ldots,n_B/N\bigr)$, a weighted mean of the block means with weights proportional to block sizes.
+
+\subsection{Bisymmetry}
+
+Arrange four values in a table with two rows and two columns:
+\begin{equation}\label{eq:derivation-14}
+\begin{array}{cc} x & y\\ z & t \end{array}
+\end{equation}
+
+\begin{proposition}[Bisymmetry]\label{prop:bisym}
+For $x,y,z,t\in I$,
+\begin{equation}\label{eq:bisym}
+  M_f\bigl(M_f(x,y),M_f(z,t)\bigr)=M_f\bigl(M_f(x,z),M_f(y,t)\bigr).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Apply $f$ to both sides and use the key identity twice. The left side gives $\tfrac12\bigl(\tfrac{f(x)+f(y)}2+\tfrac{f(z)+f(t)}2\bigr)$, which is the average of the four numbers $f(x),f(y),f(z),f(t)$. The right side gives the same average, with the terms grouped differently. Since $f$ is injective the two means coincide.
+\end{proof}
+
+The left side averages the rows and then the row means. The right side averages the columns and then the column means. The order of the two averaging operations does not matter. This property is called \emph{bisymmetry} or \emph{mediality}. It is a commutation of two averages.
+
+\subsection{Self-distributivity and balancing}
+
+\begin{proposition}[Self-distributivity]\label{prop:distributivity}
+For $x,y,z\in I$,
+\begin{equation}\label{eq:distributivity}
+ M_f\bigl(x,M_f(y,z)\bigr)=M_f\bigl(M_f(x,y),M_f(x,z)\bigr).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Writing $a=f(x)$, $b=f(y)$ and $c=f(z)$, the key identity gives $\tfrac12(a+\tfrac{b+c}{2})$ on applying $f$ to the left side. Applying $f$ to the right side gives $\tfrac12(\tfrac{a+b}{2}+\tfrac{a+c}{2})$. Both equal $\tfrac12 a+\tfrac14 b+\tfrac14 c$, and the equality follows from injectivity.
+\end{proof}
+
+\begin{proposition}[Balancing]\label{prop:balancing}
+For $x,y\in I$, write $\mu=M_f(x,y)$. Then
+\begin{equation}\label{eq:balancing}
+ M_f(x,y)=M_f\bigl(M_f(x,\mu),M_f(\mu,y)\bigr).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Write $a=f(x)$ and $b=f(y)$, so that $f(\mu)=\tfrac{a+b}{2}$ by the key identity. Applying $f$ to the right side gives
+\begin{equation}\label{eq:derivation-15}
+\frac12\left(\frac{a+f(\mu)}{2}+\frac{b+f(\mu)}{2}\right)=\frac12\left(\frac{a+b}{2}+f(\mu)\right)=\frac12\bigl(f(\mu)+f(\mu)\bigr)=f(\mu).
+\end{equation}
+The right side therefore equals $\mu$.
+\end{proof}
+
+In words: if each value is replaced by its mean with the overall mean, the overall mean does not change.
+
+\subsection{Change of variable}
+
+The next property is the one that connects Sections~\ref{sec:hill} and~\ref{sec:renyi}. It says what happens when the data are expressed in another unit or on another scale.
+
+\begin{proposition}[Change of variable]\label{prop:changevar}
+Let $U$ be an interval and let $\psi\colon U\to I$ be a continuous, strictly monotone bijection. For $y_1,\ldots,y_n\in U$ and weights $\w$,
+\begin{equation}\label{eq:changevar}
+  M_f\bigl(\psi(y_1),\ldots,\psi(y_n);\w\bigr)=\psi\Bigl(M_{f\circ\psi}(y_1,\ldots,y_n;\w)\Bigr).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+The generator $f\circ\psi$ is continuous and strictly monotone on $U$, and its inverse is $\psi^{-1}\circ f^{-1}$. Hence
+\begin{equation}\label{eq:derivation-16}
+\psi\Bigl(M_{f\circ\psi}(\mathbf{y};\w)\Bigr)=\psi\Bigl(\psi^{-1}\Bigl(f^{-1}\Bigl(\sum_iw_if\bigl(\psi(y_i)\bigr)\Bigr)\Bigr)\Bigr)=f^{-1}\Bigl(\sum_iw_if\bigl(\psi(y_i)\bigr)\Bigr),
+\end{equation}
+which is the left side of \eqref{eq:changevar}.
+\end{proof}
+
+A familiar instance: with $\psi(y)=\e^{y}$ and $f=\ln$, the generator $f\circ\psi$ is the identity, and \eqref{eq:changevar} says that the geometric mean of $\e^{y_1},\ldots,\e^{y_n}$ is the exponential of the arithmetic mean of $y_1,\ldots,y_n$.
+
+\subsection{Homogeneity}
+
+A mean is \emph{homogeneous} if scaling all values by $c>0$ scales the mean by $c$: $M(cx_1,\ldots,cx_n)=c\,M(x_1,\ldots,x_n)$. Homogeneity means that the mean does not depend on the unit of measurement. The power means are homogeneous: from \eqref{eq:power}, $\bigl(\sum_iw_i(cx_i)^r\bigr)^{1/r}=\bigl(c^r\sum_iw_ix_i^{\,r}\bigr)^{1/r}=c\,M_r$, and the geometric mean is homogeneous by the same computation with products. A theorem of \citet[Chapter~III]{hardy1934} states the converse: on $(0,\infty)$, the only homogeneous Kolmogorov means are the power means and the geometric mean. A generator outside these families gives a mean that depends on the unit. For $f(x)=\e^{x}$, for instance, $M_f(x_1,x_2)=\ln\bigl(\tfrac12(\e^{x_1}+\e^{x_2})\bigr)$. Then $M_f(0,2)=\ln\tfrac{1+\e^2}{2}\approx1.434$, whereas $2M_f(0,1)=2\ln\tfrac{1+\e}{2}\approx1.240$.
+
+\subsection{A normalisation that breaks the structure}\label{sec:normalisation}
+
+Since most generators produce means that depend on the unit, it is tempting to remove the unit by hand. Let $x_i\ge0$, let $s=x_1+\cdots+x_n>0$, and suppose $f$ is continuous and strictly monotone on an interval containing $[0,1]$. For these data define
+\begin{equation}\label{eq:normalised}
+  \widetilde M_f(x_1,\ldots,x_n)=s\;M_f\!\left(\frac{x_1}{s},\ldots,\frac{x_n}{s}\right).
+\end{equation}
+The values are first divided by their total, which makes them unit-free; the mean is computed; and the total is restored. If the constant is written as $c=1/s$, the same definition reads $\widetilde M_f(\x)=c^{-1}f^{-1}\bigl(\tfrac1n\sum_if(cx_i)\bigr)$.
+
+Two good properties survive. The new mean is homogeneous: replacing every $x_i$ by $t x_i$ replaces $s$ by $t s$ and leaves every ratio $x_i/s$ unchanged, so $\widetilde M_f$ is multiplied by $t$. It is also internal: by Proposition~\ref{prop:internal}, $M_f(\x/s)$ lies between $\min_ix_i/s$ and $\max_ix_i/s$, and multiplying by $s$ gives \eqref{eq:internal}.
+
+Two other properties can fail, because the scale $s$ depends on all the data at once. The following example demonstrates failure of the partition property. Take $f(x)=\e^{x}$ and the values $1,2,3,6$. Computing \eqref{eq:normalised} directly gives $\widetilde M_f(1,2,3,6)\approx3.151$. The block means are $\widetilde M_f(1,2)\approx1.541$ and $\widetilde M_f(3,6)\approx4.624$, and their normalised mean is $\widetilde M_f(1.541,4.624)\approx3.274$. The two results differ, because each block was divided by its own total instead of the overall total. Monotonicity can fail as well. Take $f(x)=\e^{x^2}$ on $[0,\infty)$, whose inverse is $f^{-1}(y)=\sqrt{\ln y}$. Then $\widetilde M_f(4,0,0)\approx2.692$, but raising the third value from $0$ to $1$ gives $\widetilde M_f(4,0,1)\approx2.607$: a larger value produced a smaller mean. The reason is that increasing one value also increases $s$, which shrinks all the ratios $x_i/s$ at once. These examples show that homogeneity and internality alone do not ensure the partition property or monotonicity. When the original mean is already homogeneous and defined at the normalised arguments, the normalisation in \eqref{eq:normalised} leaves it unchanged.
+
+% =====================================================================
+\section{Measuring variability}\label{sec:variability}
+
+This section turns from means to populations divided into classes. We fix the notation, state the two requirements that an index of variability should meet, and examine three classical indices: the Simpson and Herfindahl--Hirschman index, its normalised complement, and Shannon entropy. Each index is computed on the running example \eqref{eq:running}, and each will reappear in Section~\ref{sec:hill} as a special case of one formula.
+
+\subsection{Classes, shares and requirements}\label{sec:requirements}
+
+A population of $N\ge1$ individuals is divided among $k\ge2$ possible classes $C_1,\ldots,C_k$, which are mutually exclusive and together cover the population. Let $n_i$ be the number of individuals in class $C_i$. The \emph{share}, or relative abundance, of class $C_i$ is
+\begin{equation}\label{eq:shares}
+  p_i=\frac{n_i}{N},\qquad N=\sum_{i=1}^{k}n_i,\qquad \sum_{i=1}^{k}p_i=1 .
+\end{equation}
+Some categories may be empty. Introduce the support and its cardinality
+\begin{equation}\label{eq:support}
+  \support=\{i:p_i>0\},\qquad k_+=|\support|\le k.
+\end{equation}
+The fixed number $k$ of possible categories is used in the normalised indices of Section~\ref{sec:variability}. The number $k_+$ of occupied categories is used in the diversity family of Section~\ref{sec:hill}. For the running example,
+\begin{equation}\label{eq:running}
+  \p=(p_1,p_2,p_3,p_4)=(0.4,\;0.3,\;0.2,\;0.1).
+\end{equation}
+In this example $k=k_+=4$, as shown in Figure~\ref{fig:diversity}(a).
+
+An index of variability is a function of the shares. Following \citet{wilcox1973}, we ask two things of it. First, it should take values in $[0,1]$, be equal to $0$ exactly when the whole population is in one class (no variability), and be equal to $1$ exactly when all $k$ classes have the same share $1/k$ (maximal variability). Second, it should be a continuous function of the shares, so that a small transfer of individuals between classes produces a small change in the index. The first requirement fixes the two endpoints; it says nothing about the order of distributions in between, and different indices order them differently.
+
+\subsection{The Simpson and Herfindahl--Hirschman index}
+
+Draw two individuals at random from the population, independently and with replacement. The probability that the first falls in class $C_i$ is $p_i$, and the probability that both fall in $C_i$ is $p_i^2$. Summing over the classes, the probability that the two individuals belong to the same class is
+\begin{equation}\label{eq:simpson}
+  \lambda=\sum_{i=1}^{k}p_i^{\,2}=\sum_{i=1}^{k}\left(\frac{n_i}{N}\right)^{2}.
+\end{equation}
+This is \emph{Simpson's index} \citep{simpson1949}; we use Simpson's own letter $\lambda$, because $D$ will denote diversity in Section~\ref{sec:hill}. If $N\ge2$ and the two individuals are drawn without replacement, the second draw has $N-1$ individuals left, of which $n_i-1$ are in $C_i$ when the first was, and the probability becomes
+\begin{equation}\label{eq:simpson-finite}
+  \lambda'=\sum_{i=1}^{k}\frac{n_i}{N}\cdot\frac{n_i-1}{N-1}=\frac{1}{N(N-1)}\sum_{i=1}^{k}n_i(n_i-1).
+\end{equation}
+For an independent and identically distributed sample of size $N\ge2$ from a probability distribution with true shares $\pi_i$, the counts are multinomial. Since $\mathbb{E}[n_i(n_i-1)]=N(N-1)\pi_i^2$, the statistic in \eqref{eq:simpson-finite} is unbiased for $\sum_i\pi_i^2$. In sampling without replacement from a finite population it instead estimates that population's pair probability without replacement. For the observed shares in \eqref{eq:shares}, the exact relation is
+\begin{equation}\label{eq:simpson-relation}
+  \lambda'=\frac{N\lambda-1}{N-1},\qquad
+  \lambda-\lambda'=\frac{1-\lambda}{N-1}.
+\end{equation}
+Thus their difference is of order $1/N$.
+
+\emph{Range.} Since $0\le p_i\le1$, we have $p_i^2\le p_i$, so $\lambda\le\sum_ip_i=1$, with equality exactly when one share equals $1$. For a lower bound we use the Cauchy--Schwarz inequality on the vectors $(1,\ldots,1)$ and $(p_1,\ldots,p_k)$:
+\begin{equation}\label{eq:derivation-17}
+1=\left(\sum_{i=1}^{k}1\cdot p_i\right)^{2}\le\left(\sum_{i=1}^{k}1^2\right)\left(\sum_{i=1}^{k}p_i^{\,2}\right)=k\,\lambda,
+\end{equation}
+with equality exactly when the two vectors are proportional, that is, when every $p_i=1/k$. Hence
+\begin{equation}\label{eq:simpson-range}
+  \frac1k\le\lambda\le1 .
+\end{equation}
+The index is large for a concentrated population and small for a diverse one. It approaches $0$ only as the number of classes grows; for a fixed $k$ it cannot go below $1/k$. The finite form $\lambda'$ can be $0$, when every individual is in a class of its own.
+
+\emph{A mean in disguise.} Equation \eqref{eq:simpson} can be read as $\lambda=\sum_ip_i\cdot p_i$: the arithmetic mean of the shares, weighted by the shares themselves. Pick an individual at random and look up the share of its class: the expected value of that share is $\lambda$. In this sense $\lambda$ is the \emph{typical share} as seen by a randomly chosen individual. This reading is the seed of Section~\ref{sec:hill}.
+
+\emph{Economics.} In industrial organisation, $p_i$ is the market share of firm $i$ and $\lambda$ is the Herfindahl--Hirschman index. \citet[p.~98]{hirschman1945} proposed the square root of the sum of squared percentage shares as a measure of the concentration of a country's foreign trade; \citet{herfindahl1950} used the sum of squares itself for the steel industry; and \citet{hirschman1964} later pointed out the common origin. In competition policy, shares are usually expressed in percent, which multiplies $\lambda$ by $10{,}000$.
+
+\begin{example}
+For the running example, $\lambda=0.4^2+0.3^2+0.2^2+0.1^2=0.16+0.09+0.04+0.01=0.30$. On the conventional 0--10,000 HHI scale this is $3000$. The lower bound for four classes is $1/4=0.25$.
+\end{example}
+
+\subsection{Two repairs and a normalised index}
+
+Since $\lambda$ decreases as diversity increases, two transformations are used to obtain an index that increases with diversity.
+
+The \emph{reciprocal} $1/\lambda$ lies in $[1,k]$, by \eqref{eq:simpson-range}. It has a direct interpretation: if all $k$ classes had the same share, then $\lambda=1/k$ and $1/\lambda=k$. So $1/\lambda$ is the number of equally common classes that would produce the same value of $\lambda$; it is an \emph{effective number of classes}. For the running example, $1/\lambda=3.33$: four firms with shares $(0.4,0.3,0.2,0.1)$ are as concentrated, by this measure, as $3.33$ firms of equal size.
+
+The \emph{complement} $1-\lambda$ is the probability that two individuals drawn with replacement belong to different classes. It is known as the \emph{Gini--Simpson index}, as the \emph{Gibbs--Martin index} \citep{gibbs1962}, and, in organisational studies, as Blau's index of heterogeneity \citep{blau1977}. It lies in $[0,1-1/k]$.
+
+Neither transformation satisfies the first requirement of the previous subsection. The reciprocal ranges over $[1,k]$, and the complement reaches $1-1/k$, not $1$, when all classes are equally common. The second defect is repaired by dividing by the maximum:
+\begin{equation}\label{eq:V}
+  V=\frac{1-\lambda}{1-1/k}=\frac{k}{k-1}\left(1-\sum_{i=1}^{k}p_i^{\,2}\right),\qquad k\ge2 .
+\end{equation}
+Now $V=0$ exactly when $\lambda=1$, that is, when one class contains everyone, and $V=1$ exactly when $\lambda=1/k$, that is, when all shares are equal. So $V$ satisfies both requirements. The same index appears under several names: it is the index of qualitative variation of Mueller and Schuessler discussed by \citet[p.~208, Eq.~(2)]{agresti1978}, the index $M_2$ of \citet{gibbs1975}, and the variance analogue of \citet{wilcox1973}. The last name comes from writing $V$ in terms of counts. Since $\sum_i(n_i-N/k)^2=N^2\lambda-N^2/k$, one has
+\begin{equation}\label{eq:derivation-18}
+V=1-\frac{\sum_{i=1}^{k}\bigl(n_i-N/k\bigr)^2}{N^2(k-1)/k},
+\end{equation}
+which is one minus the sum of squared deviations of the counts from their mean, divided by its largest possible value. Equivalently, both sums can be divided by $k$ to obtain a ratio of variances.
+
+\emph{Many classes.} For large $k$ the normalising factor $k/(k-1)$ tends to $1$, and $V$ approaches the Gini--Simpson index. More precisely, $V-(1-\lambda)=(1-\lambda)/(k-1)$, and since $1-\lambda\le1-1/k$, this difference is at most $1/k$. Hence $\lvert V-(1-\lambda)\rvert\le1/k$: with many classes, the normalised index and the Gini--Simpson index are practically the same.
+
+\begin{example}
+For the running example, $1-\lambda=0.70$ and $V=\tfrac43\cdot0.70\approx0.933$.
+\end{example}
+
+\subsection{Shannon entropy}
+
+The \emph{Shannon entropy} of the shares is
+\begin{equation}\label{eq:shannon}
+  H=-\sum_{i=1}^{k}p_i\ln p_i ,
+\end{equation}
+with the convention $0\ln0=0$, justified by $t\ln t\to0$ as $t\to0^+$ \citep{shannon1948}. Each term $-\ln p_i$ is large when class $C_i$ is rare, and $H$ averages these terms with weights $p_i$. Section~\ref{sec:renyi} returns to this reading.
+
+\emph{Units.} The logarithm in \eqref{eq:shannon} may be taken in any base $b>1$. The base fixes the unit, as in the following table.
+
+\begin{center}
+\begin{tabular}{ccl}
+\toprule
+Base & Logarithm & Unit\\
+\midrule
+$2$ & $\log_2$ & bits\\
+$\e$ & $\ln$ & nats\\
+$10$ & $\log_{10}$ & hartleys (also called bans or decits)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Values in different bases are proportional. Writing every logarithm through the natural one, $\log_ba=\ln a/\ln b$, we obtain
+\begin{equation}\label{eq:changebase}
+  \log_ba\cdot\log_cb=\frac{\ln a}{\ln b}\cdot\frac{\ln b}{\ln c}=\frac{\ln a}{\ln c}=\log_ca .
+\end{equation}
+Applying \eqref{eq:changebase} to each term of \eqref{eq:shannon} shows that the entropy in base $c$ equals the entropy in base $b$ multiplied by $\log_cb$. For example, the entropy in bits equals the entropy in nats divided by $\ln2$.
+
+\emph{Range.} Each term of \eqref{eq:shannon} is nonnegative, so $H\ge0$, with equality exactly when one share is $1$. For an upper bound, use the concavity of the logarithm (Jensen's inequality), summing over the classes with $p_i>0$:
+\begin{equation}\label{eq:derivation-19}
+H=\sum_{i\in\support}p_i\ln\frac{1}{p_i}\;\le\;\ln\left(\sum_{i\in\support}p_i\cdot\frac1{p_i}\right)=\ln k_+\le\ln k .
+\end{equation}
+The first inequality is an equality exactly when the shares are equal on the support, and the second exactly when $k_+=k$. Hence $H=\ln k$ exactly when all $k$ shares are equal. This inequality is the geometric-arithmetic mean inequality of Proposition~\ref{prop:powerineq} in disguise: the left side is the logarithm of the weighted geometric mean of the numbers $1/p_i$, and the middle is the logarithm of their weighted arithmetic mean. Dividing by the maximum gives the normalised entropy
+\begin{equation}\label{eq:evenness}
+  J=\frac{H}{\ln k},\qquad k\ge2,
+\end{equation}
+which satisfies both requirements of an index of variability. When all $k$ categories are occupied, this coincides with Pielou's evenness in ecology \citep{pielou1966}, and it is one of the indices of qualitative variation listed by \citet{wilcox1973}. The ecological convention uses $\ln k_+$ in the denominator when $k_+\ge2$.
+
+\begin{example}
+For the running example, $H=-(0.4\ln0.4+0.3\ln0.3+0.2\ln0.2+0.1\ln0.1)\approx0.3665+0.3612+0.3219+0.2303=1.2799$ nats, or $1.2799/\ln2\approx1.846$ bits. The maximum for four classes is $\ln4\approx1.386$ nats, and $J\approx0.923$.
+\end{example}
+
+% =====================================================================
+\section{Diversity as the reciprocal of a typical share}\label{sec:hill}
+
+This section contains the main construction. We take the observation of Section~\ref{sec:variability}, that $\lambda$ is a typical share and $1/\lambda$ an effective number of classes, and replace the arithmetic mean by any power mean. The result is a one-parameter family of diversities, introduced by \citet{hill1973} and advocated by \citet{jost2006}, that contains the number of classes, the exponential of Shannon entropy and the reciprocal of the Simpson index. Throughout this section, sums, products and extrema involving shares are taken over the support $\support$ in \eqref{eq:support}. The arguments and weights in $M_r(\p;\p)$ are restricted to that support.
+
+\subsection{The construction}
+
+Choose an individual at random. It belongs to class $C_i$ with probability $p_i$, and that class has share $p_i$. A typical share, as seen by a random individual, is therefore a mean of the values $p_1,\ldots,p_k$ with weights $p_1,\ldots,p_k$. If all $k_+$ occupied classes have equal shares, every such mean equals $1/k_+$, and its reciprocal is $k_+$, the number of occupied classes. This suggests measuring diversity by the reciprocal of a typical share, which reads as \emph{the number of equally common classes that would have the same typical share}. The arithmetic mean gives $\lambda$ and the diversity $1/\lambda$; any power mean gives another.
+
+\begin{definition}[Diversity of order $q$]\label{def:hill}
+For a real number $q$, the \emph{diversity of order $q$} of the shares $\p=(p_1,\ldots,p_k)$ is the reciprocal of their power mean of order $q-1$, weighted by themselves:
+\begin{equation}\label{eq:hill-def}
+  D_q(\p)=\frac{1}{M_{q-1}(\p;\p)} .
+\end{equation}
+\end{definition}
+
+The shift by one is a convention inherited from \citet{hill1973}; it makes the formula below clean. For $q\ne1$, substitute \eqref{eq:power} with $r=q-1$, values $x_i=p_i$ and weights $w_i=p_i$:
+\begin{equation}\label{eq:derivation-20}
+M_{q-1}(\p;\p)=\left(\sum_{i\in\support}p_i\cdot p_i^{\,q-1}\right)^{1/(q-1)}=\left(\sum_{i\in\support}p_i^{\,q}\right)^{1/(q-1)} .
+\end{equation}
+Taking the reciprocal changes the sign of the exponent, $1/(q-1)\to-1/(q-1)=1/(1-q)$, so that
+\begin{equation}\label{eq:hill}
+  \boxed{\;D_q(\p)=\left(\sum_{i\in\support}p_i^{\,q}\right)^{1/(1-q)},\qquad q\ne1.\;}
+\end{equation}
+These numbers are often called \emph{Hill numbers}. For nonnegative orders, increasing $q$ increases the emphasis on common classes. Hill numbers of negative order emphasise rare classes and exceed the number of occupied classes unless the shares on the support are equal.
+
+\subsection{The special orders}
+
+\emph{Order $q=0$: the number of classes.} The mean has order $-1$, the harmonic mean: $M_{-1}(\p;\p)=1\big/\sum_{i\in\support}p_i\cdot(1/p_i)=1/k_+$. Hence $D_0=k_+$. Formula \eqref{eq:hill} gives the same: $\sum_{i\in\support}p_i^0=k_+$, raised to the power $1$. The diversity of order $0$ counts the classes present and ignores their shares; ecologists call it species richness.
+
+\emph{Order $q=1$: the exponential of Shannon entropy.} The mean has order $0$, the weighted geometric mean of Proposition~\ref{prop:order0}: $M_0(\p;\p)=\prod_{i\in\support}p_i^{\,p_i}$. Hence
+\begin{equation}\label{eq:derivation-21}
+D_1=\frac{1}{\prod_{i\in\support}p_i^{\,p_i}} ,\qquad \ln D_1=-\ln\prod_{i\in\support}p_i^{\,p_i}=-\sum_{i\in\support}p_i\ln p_i=H .
+\end{equation}
+So $D_1=\e^{H}$. Since $M_0$ is the limit of $M_r$ as $r\to0$ (Proposition~\ref{prop:order0}), $D_1$ is also the limit of \eqref{eq:hill} as $q\to1$; no separate computation is needed.
+
+\emph{Order $q=2$: the reciprocal of the Simpson index.} The mean has order $1$, the arithmetic mean, $M_1(\p;\p)=\sum_{i\in\support}p_i^{\,2}=\lambda$. Hence $D_2=1/\lambda$, the effective number of the previous section.
+
+\emph{Order $q\to+\infty$: the dominant class.} The mean tends to $\max_ip_i$ by Proposition~\ref{prop:orderinf}, so $D_{+\infty}=1/\max_ip_i$. This is the reciprocal of the Berger--Parker dominance index \citep{berger1970}; it looks only at the largest class.
+
+\emph{Order $q\to-\infty$: the rarest occupied class.} Proposition~\ref{prop:orderinf} also yields
+\begin{equation}\label{eq:hill-limits}
+ D_{-\infty}=\frac{1}{\min_{i\in\support}p_i},
+ \qquad
+ D_{+\infty}=\frac{1}{\max_{i\in\support}p_i}.
+\end{equation}
+Both limits in \eqref{eq:hill-limits} occur in Hill's original treatment \citep[p.~429]{hill1973}. For the running example $D_{-\infty}=10$ and $D_{-1}=\sqrt{125/6}\approx4.564$.
+
+\begin{example}
+For the running example, $D_0=4$, $D_1=\e^{1.2799}\approx3.596$, $D_2=1/0.30\approx3.333$, $D_3=(0.4^3+0.3^3+0.2^3+0.1^3)^{-1/2}=0.1^{-1/2}\approx3.162$, and $D_{+\infty}=1/0.4=2.5$. Figure~\ref{fig:diversity}(b) plots $D_q$ against $q$.
+\end{example}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.98\textwidth]{diversity_v4.png}
+  \caption{The running example. (a) Shares of four classes, $\p=(0.4,0.3,0.2,0.1)$. (b) Diversity of order $q$, equation \eqref{eq:hill}, over $-8\le q\le8$ for these shares (solid curve) and for four equal shares (dotted line at $4$). The marked points show orders $-1$, $0$, $1$ and $2$. The dashed lines show the two limits in \eqref{eq:hill-limits}.}
+  \label{fig:diversity}
+\end{figure}
+
+\subsection{Properties}
+
+The properties of $D_q$ follow from those of the power mean, with no new computation.
+
+\emph{Equal shares.} If $p_i=1/k_+$ for every $i\in\support$, every mean over the occupied classes equals $1/k_+$, so $D_q=k_+$ for every $q$. Conversely, by the equality case of Proposition~\ref{prop:powerineq}, $D_q$ is the same for two different orders only if all shares present are equal.
+
+\emph{Decrease in $q$.} By Proposition~\ref{prop:powerineq}, $M_{q-1}(\p;\p)$ does not decrease as $q$ increases, so its reciprocal $D_q$ does not increase:
+\begin{equation}\label{eq:derivation-22}
+k_+=D_0\;\ge\;D_1=\e^{H}\;\ge\;D_2=\frac1\lambda\;\ge\;\cdots\;\ge\;D_{+\infty}=\frac{1}{\max_ip_i}\;\ge\;1 .
+\end{equation}
+For $q<0$, $D_q>k_+$ whenever the positive shares are unequal. Internality (Proposition~\ref{prop:internal}), applied to $M_{q-1}(\p;\p)$, gives $D_{+\infty}\le D_q\le D_{-\infty}$ for every order, that is,
+\begin{equation}\label{eq:hill-bounds}
+  \frac{1}{\max_{i\in\support}p_i}\le D_q\le
+  \frac{1}{\min_{i\in\support}p_i}.
+\end{equation}
+Both bounds in \eqref{eq:hill-bounds} are approached as limits. Combining \eqref{eq:hill-bounds} with \eqref{eq:derivation-22} gives $D_{+\infty}\le D_q\le k_+$ for $q\ge0$ and $k_+\le D_q\le D_{-\infty}$ for $q\le0$. The curve $q\mapsto D_q$ is called the \emph{diversity profile} (Figure~\ref{fig:diversity}). It is constant for a uniform distribution on the support and strictly decreasing otherwise. The interpretation as an effective number bounded by the observed richness applies to nonnegative orders.
+
+\emph{Continuity.} For $q>0$, $D_q$ is continuous in $\p$ on the whole probability simplex, including zero shares. For $q\ne1$ this follows from $p_i^q\to0$ as $p_i\to0^+$, and for $q=1$ from $p_i\ln p_i\to0$. For $q\le0$, continuity fails when the support changes. Take $\p=(1-\varepsilon,\varepsilon)$ with $0<\varepsilon<1$. Then $D_0=2$, whereas $D_0=1$ at $\varepsilon=0$. For $q<0$, the term $\varepsilon^q$ diverges as $\varepsilon\to0^+$ and $1/(1-q)>0$, so $D_q\to\infty$. In particular, $D_{-1}=\bigl(1/(1-\varepsilon)+1/\varepsilon\bigr)^{1/2}$ is about $31.6$ at $\varepsilon=10^{-3}$, whereas $D_{-1}=1$ at $\varepsilon=0$. Thus orders $q\le0$ fail the continuity requirement of Section~\ref{sec:requirements}. Order zero counts even the rarest occupied class, and very rare classes dominate negative orders.
+
+\emph{Link with the normalised index.} Since $\lambda=1/D_2$, the index \eqref{eq:V} is a function of the diversity of order $2$:
+\begin{equation}\label{eq:derivation-23}
+V=\frac{k}{k-1}\left(1-\frac{1}{D_2}\right).
+\end{equation}
+
+\subsection{R\'enyi entropy}
+
+The logarithm of the diversity of order $q$ is the \emph{R\'enyi entropy of order $q$} \citep{renyi1961}:
+\begin{equation}\label{eq:renyi}
+  H_q=\ln D_q=\frac{1}{1-q}\,\ln\left(\sum_{i\in\support}p_i^{\,q}\right),\qquad q\ne1 ,
+\end{equation}
+with $H_1=H$, the Shannon entropy, as the limit $q\to1$. Three orders have their own names: $H_0=\ln k_+$ is the Hartley entropy, $H_1$ is Shannon's, and $H_2=-\ln\lambda$ is the collision entropy. For the running example, $H_2=\ln(10/3)\approx1.204$ nats. The entropies and the diversities determine one another. For nonnegative orders, expressing diversity in effective classes provides a direct multiplicative interpretation \citep{jost2006}.
+
+% =====================================================================
+\section{Entropy as a mean of surprisals}\label{sec:renyi}
+
+This section reaches the R\'enyi entropies a second time, by the route that R\'enyi himself followed. Shannon entropy is an arithmetic mean of surprisals; R\'enyi replaced this arithmetic mean by a Kolmogorov mean, and the exponential generator gives entropies that remain additive for independent systems and reproduce \eqref{eq:renyi}. Proposition~\ref{prop:changevar} then shows why the two routes must agree. In this section $a=(a_1,\ldots,a_k)$ and $b=(b_1,\ldots,b_m)$ denote two probability distributions, so that the letter $q$ remains free for the order. We discard zero-probability outcomes and relabel each support before forming surprisals.
+
+\subsection{Surprisal and Shannon entropy}
+
+The \emph{surprisal}, or self-information, of an outcome of probability $a_i$ is
+\begin{equation}\label{eq:surprisal}
+  I_i=-\ln a_i .
+\end{equation}
+It is $0$ for a certain outcome, it grows as the outcome becomes rarer, and it is additive for independent outcomes: two independent outcomes of probabilities $a_i$ and $b_j$ occur together with probability $a_ib_j$, and $-\ln(a_ib_j)=-\ln a_i-\ln b_j$. Shannon entropy is the arithmetic mean of the surprisals, weighted by the probabilities:
+\begin{equation}\label{eq:shannon-mean}
+  H(a)=\sum_{i=1}^{k}a_iI_i=-\sum_{i=1}^{k}a_i\ln a_i .
+\end{equation}
+
+\subsection{Additivity for independent systems}
+
+Let two systems be independent, with distributions $a$ and $b$. The joint system has $km$ outcomes $(i,j)$, with probabilities $a_ib_j$; we write $a\otimes b$ for this product distribution. Its entropy is computed in five steps:
+\begin{equation}\label{eq:shannon-additivity}\begin{aligned}
+  H(a\otimes b)&=-\sum_{i,j}a_ib_j\ln(a_ib_j)\\
+  &=-\sum_{i,j}a_ib_j\bigl(\ln a_i+\ln b_j\bigr)\\
+  &=-\sum_{i,j}a_ib_j\ln a_i-\sum_{i,j}a_ib_j\ln b_j\\
+  &=-\Bigl(\sum_jb_j\Bigr)\sum_ia_i\ln a_i-\Bigl(\sum_ia_i\Bigr)\sum_jb_j\ln b_j\\
+  &=-\sum_ia_i\ln a_i-\sum_jb_j\ln b_j\\
+  &=H(a)+H(b).
+\end{aligned}\end{equation}
+Entropy is additive for independent systems. In terms of diversity, $D_1(a\otimes b)=\e^{H(a)+H(b)}=D_1(a)\,D_1(b)$: two independent communities with $3$ and $5$ effective classes form a joint system with $15$.
+
+\subsection{R\'enyi's question}
+
+Replace the arithmetic mean in \eqref{eq:shannon-mean} by a weighted Kolmogorov mean with generator $g$:
+\begin{equation}\label{eq:generalised-entropy}
+  H_g(a)=g^{-1}\!\left(\sum_{i=1}^{k}a_i\,g(I_i)\right).
+\end{equation}
+For which generators does the corresponding mean preserve additivity? For entropy on generalised distributions, \citet[Section~2, pp.~551--553]{renyi1961} gives two results. Theorem~1 yields Shannon entropy under Postulates~1--5. In Postulate~$5'$, a quasi-arithmetic mean replaces the arithmetic mean of Postulate~5. On p.~552, R\'enyi leaves open which generators make this postulate compatible with additivity. Theorem~2 on p.~553 assumes the exponential generator in his equation~(2.13) and yields the entropy of order $q>0$, $q\ne1$. Formula \eqref{eq:renyi} extends the same expression to $q\le0$; the calculations below hold for every real $q\ne1$. For information gain $I(Q\mid P)$ between pairs of generalised distributions, his Theorem~3 \citep[Section~3, pp.~555--558]{renyi1961} shows that the generator must be linear or exponential under Postulates~6--10. Postulate~8 fixes the unit in bits, whereas these notes use nats. In the proof, equation~(3.21) of that paper gives translation equivariance for arbitrary finite lists of real arguments with positive normalised weights. See also \citet{aczel1975}. The following calculations verify the sufficiency of these generators for the ordinary probability distributions considered here.
+
+\emph{The exponential generator.} With $g(t)=\e^{(1-q)t}$ and $I_i=-\ln a_i$,
+\begin{equation}\label{eq:derivation-24}
+g(I_i)=\e^{-(1-q)\ln a_i}=a_i^{\,q-1},\qquad \sum_ia_i\,g(I_i)=\sum_ia_i\cdot a_i^{\,q-1}=\sum_ia_i^{\,q}.
+\end{equation}
+The inverse of $g$ is $g^{-1}(y)=\ln y/(1-q)$. Therefore
+\begin{equation}\label{eq:derivation-25}
+H_g(a)=\frac{1}{1-q}\ln\left(\sum_ia_i^{\,q}\right)=H_q(a),
+\end{equation}
+which is \eqref{eq:renyi}.
+
+\needspace{3\baselineskip}
+\emph{Additivity.} For the product distribution,
+\begin{equation}\label{eq:derivation-26}
+\sum_{i,j}(a_ib_j)^q=\sum_{i,j}a_i^{\,q}\,b_j^{\,q}=\left(\sum_ia_i^{\,q}\right)\left(\sum_jb_j^{\,q}\right).
+\end{equation}
+Taking logarithms and dividing by $1-q$ gives $H_q(a\otimes b)=H_q(a)+H_q(b)$, and exponentiating gives $D_q(a\otimes b)=D_q(a)\,D_q(b)$ for every finite order $q$, not only for $q=1$. The same identities hold at the two limiting orders, because the extrema of the positive product shares equal the corresponding products of extrema.
+
+\subsection{Two routes, one mean}
+
+We now have two descriptions of the same object. In Section~\ref{sec:hill}, $D_q$ is the reciprocal of a power mean of the shares. In this section, $\ln D_q$ is an exponential Kolmogorov mean of the surprisals. Proposition~\ref{prop:changevar} shows that these are one mean written in two coordinates. Shares and surprisals are related by the continuous decreasing bijection
+\begin{equation}\label{eq:derivation-27}
+\psi\colon\R\to(0,\infty),\qquad\psi(t)=\e^{-t},\qquad a_i=\psi(I_i).
+\end{equation}
+Take the power generator $f(x)=x^{q-1}$ for the shares, with $q\ne1$. Proposition~\ref{prop:changevar} applies with $U=\R$ and $I=(0,\infty)$. Then $f\bigl(\psi(t)\bigr)=\e^{-(q-1)t}=\e^{(1-q)t}=g(t)$, which is exactly R\'enyi's generator. Proposition~\ref{prop:changevar} gives
+\begin{equation}\label{eq:derivation-28}
+M_{q-1}(a;a)=M_f\bigl(\psi(I_1),\ldots,\psi(I_k);a\bigr)=\psi\bigl(M_g(I_1,\ldots,I_k;a)\bigr)=\e^{-H_q(a)} .
+\end{equation}
+Taking reciprocals, $D_q(a)=1/M_{q-1}(a;a)=\e^{H_q(a)}$. For $q=1$ the same argument runs with $f=\ln$: then $f\circ\psi(t)=-t$ is affine, and Proposition~\ref{prop:affine} reduces it to the arithmetic mean of the surprisals, which is Shannon entropy. The typical share of Section~\ref{sec:hill} and the typical surprisal of this section are the same Kolmogorov mean, read on the scale of probabilities and on the scale of information.
+
+\section{Summary}\label{sec:summary}
+Table~\ref{tab:summary} lists the indices discussed in these notes, each written as a Kolmogorov mean or as a function of one, together with its value for the running example.
+
+\begin{table}[htbp]
+\centering
+\caption{Indices of concentration and diversity as Kolmogorov means. Here $M_r(\p;\p)$ is the power mean of order $r$ of the shares weighted by themselves, and $\boldsymbol{I}=(I_i)_{i\in\support}$ with $I_i=-\ln p_i$. The means of the $I_i$ use weights $p_i$. The last column gives the value for $\p=(0.4,0.3,0.2,0.1)$.}
+\label{tab:summary}
+\renewcommand{\arraystretch}{1.3}
+\small\setlength{\tabcolsep}{4pt}\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xllc@{}}
+\toprule
+Index & Formula & As a mean & Example\\
+\midrule
+Simpson / HHI & $\lambda=\sum_ip_i^2$ & $M_1(\p;\p)$ & $0.30$\\
+Gini--Simpson & $1-\lambda$ & $1-M_1(\p;\p)$ & $0.70$\\
+Normalised Gini--Simpson & $V=\tfrac{k}{k-1}(1-\lambda)$ & $\tfrac{k}{k-1}\bigl(1-M_1(\p;\p)\bigr)$ & $0.933$\\
+Shannon entropy & $H=-\sum_ip_i\ln p_i$ & arithmetic mean of $I_i$ & $1.280$\\
+Normalised entropy & $J=H/\ln k$ & (arithmetic mean of the $I_i$)$/\ln k$ & $0.923$\\
+R\'enyi entropy ($q\ne1$) & $H_q=\frac{1}{1-q}\ln\sum_ip_i^q$ & $M_g(\boldsymbol{I};\p)$, $g(t)=\e^{(1-q)t}$ & $H_2=1.204$\\
+Occupied classes & $D_0=k_+$ & $1/M_{-1}(\p;\p)$ & $4$\\
+Exponential of Shannon & $D_1=\e^{H}$ & $1/M_{0}(\p;\p)$ & $3.596$\\
+Inverse Simpson & $D_2=1/\lambda$ & $1/M_{1}(\p;\p)$ & $3.333$\\
+Inverse Berger--Parker & $D_{+\infty}=1/\max_ip_i$ & $1/M_{+\infty}(\p;\p)$ & $2.500$\\
+Rarest class & $D_{-\infty}=1/\min_{i\in\support}p_i$ & $1/M_{-\infty}(\p;\p)$ & $10.000$\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Three facts organise the table. A diversity is the reciprocal of a typical share, and the choice of power mean is the choice of order $q$. The power mean inequality orders the diversities, from the rarest occupied class at $q=-\infty$, through the number of occupied classes at $q=0$, to the dominant class at $q=+\infty$, and both extremes and intermediate orders describe different aspects of the share distribution. The logarithm of a diversity is an entropy, and the same quantity is a Kolmogorov mean of surprisals; the two descriptions are related by the change of variable $p=\e^{-I}$. The normalised indices $V$ and $J$, which satisfy the requirements of an index of qualitative variation, are rescaled functions of $D_2$ and $D_1$.
+
+\pagebreak
+\fancypagestyle{summaryandexercises}{\fancyhead[R]{\small Sections~\ref{sec:summary} and~\ref{sec:exercises}}}
+\thispagestyle{summaryandexercises}
+Several topics are left out of these notes. Diversity that accounts for similarity between classes is treated by \citet{leinster2012} and \citet{leinster2021}. The estimation of $D_q$ from a finite sample, where the plug-in estimator is biased, and the decomposition of diversity into components within and between groups, are discussed by \citet{jost2006} and in the references given there.
+
+\section{Exercises with solutions}\label{sec:exercises}
+The following exercises develop the main identities in settings different from the running example. Each solution follows its statement.
+
+\begin{exercise}[Weighted geometric mean and block substitution]
+For $f(x)=\ln x$, calculate the weighted mean of $(1,4,16)$ with weights $(1/2,1/4,1/4)$. Verify the result by grouping the last two entries into a block.
+\end{exercise}
+\begin{solution}
+Using \eqref{eq:weighted}, the geometric mean is
+\begin{equation}\label{eq:ex-geom}
+ M_f=1^{1/2}4^{1/4}16^{1/4}=2\sqrt{2}.
+\end{equation}
+The last two entries have total weight $1/2$ and equal conditional weights. Their geometric mean is $\sqrt{4\cdot16}=8$. The mean of $1$ and $8$ with weights $1/2$ each is $\sqrt8=2\sqrt2$, agreeing with \eqref{eq:ex-geom}.
+\end{solution}
+
+\begin{exercise}[Empty categories]
+Consider the fixed set of four classes with shares $(1/2,1/2,0,0)$. Compute $\lambda$, $V$, $J$, and $D_q$ for every finite real order $q$.
+\end{exercise}
+\begin{solution}
+Here $k=4$ and $k_+=2$. Equations \eqref{eq:simpson}, \eqref{eq:V} and \eqref{eq:evenness} give
+\begin{equation}\label{eq:ex-empty}
+ \lambda=\tfrac12,\qquad V=\tfrac23,\qquad
+ H=\ln2,\qquad J=\tfrac12.
+\end{equation}
+For $q\ne1$, the sum over the occupied classes in \eqref{eq:hill} equals $2(1/2)^q=2^{1-q}$, so $D_q=2$. The order-one limit is also $\e^{\ln2}=2$. The normalised entropy relative to the occupied support is one, whereas $J$ in \eqref{eq:ex-empty} refers to all four possible classes.
+\end{solution}
+
+\begin{exercise}[Two sampling schemes]
+A finite population has counts $(3,2,1)$ in three classes. Compute the probability that two draws belong to the same class under each sampling scheme.
+\end{exercise}
+\begin{solution}
+With $N=6$, the shares are $(1/2,1/3,1/6)$. Equations \eqref{eq:simpson} and \eqref{eq:simpson-finite} give
+\begin{equation}\label{eq:ex-pairs}
+ \lambda=\frac{9+4+1}{36}=\frac7{18},\qquad
+ \lambda'=\frac{3\cdot2+2\cdot1}{6\cdot5}=\frac4{15}.
+\end{equation}
+Substitution into \eqref{eq:simpson-relation} verifies the relation between these probabilities.
+\end{solution}
+
+\needspace{8\baselineskip}
+\begin{exercise}[Independent products]
+Let $a=(1/2,1/2)$ and $b=(3/4,1/4)$. Calculate $D_2(a\otimes b)$ directly and by multiplicativity.
+\end{exercise}
+\begin{solution}
+The product distribution is $(3/8,1/8,3/8,1/8)$. Equation \eqref{eq:hill} yields
+\begin{equation}\label{eq:ex-product}
+ D_2(a\otimes b)=\left(2\frac9{64}+2\frac1{64}\right)^{-1}
+ =\frac{16}{5}.
+\end{equation}
+The marginal diversities are $D_2(a)=2$ and $D_2(b)=1/(9/16+1/16)=8/5$, whose product equals \eqref{eq:ex-product}.
+\end{solution}
+
+\begin{exercise}[Negative order]
+For $b=(3/4,1/4)$, compare $D_{-1}$ with the richness and both limiting orders.
+\end{exercise}
+\begin{solution}
+Direct substitution and \eqref{eq:hill-limits} give
+\begin{equation}\label{eq:ex-negative}
+ D_{-\infty}=4,\quad D_{-1}=\sqrt{\tfrac43+4}
+ =\frac4{\sqrt3},\quad D_0=2,\quad D_{+\infty}=\frac43.
+\end{equation}
+The numbers are in strictly decreasing order, which illustrates the bounds in \eqref{eq:hill-bounds}.
+\end{solution}
+
+\begin{exercise}[Equivariance and exponential means]
+Let $g(t)=\e^{ct}$ with $c\ne0$. Derive the translation law for the weighted quasi-arithmetic mean of a list of real values.
+\end{exercise}
+\begin{solution}
+For $w_i\ge0$ with $\sum_i w_i=1$ and arbitrary real $u$, the definition gives
+\begin{equation}\label{eq:ex-translation}
+\begin{aligned}
+ M_g(\mathbf{x}+u;\mathbf{w})
+ &=\frac1c\ln\left(\sum_iw_i\e^{c(x_i+u)}\right)\\
+ &=u+\frac1c\ln\left(\sum_iw_i\e^{cx_i}\right)
+ =u+M_g(\mathbf{x};\mathbf{w}).
+\end{aligned}
+\end{equation}
+The same law holds for the arithmetic mean. This calculation illustrates the condition used in the broader characterisation discussed in Section~\ref{sec:renyi}.
+\end{solution}
+
+\section*{Glossary of symbols}
+\markboth{Glossary}{}
+\addcontentsline{toc}{section}{Glossary of symbols}
+\begingroup\renewcommand{\arraystretch}{1.25}
+\setlength{\LTpre}{0pt}
+\setlength{\LTpost}{0pt}
+\begin{longtable}{@{}p{29mm}p{\dimexpr\textwidth-29mm-2\tabcolsep\relax}@{}}
+\toprule
+\textbf{Symbol} & \textbf{Meaning}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Symbol} & \textbf{Meaning}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+$I$, $U$ & Domain of a generator and source interval of a change of variable $\psi\colon U\to I$.\\
+$f$, $g$ & Continuous strictly monotone generators of quasi-arithmetic means.\\
+$\mathbf{x}$, $\mathbf{w}$ & Values and nonnegative normalised weights of a finite mean.\\
+$n$, $m$ & Number of arguments; size of a partial block, or number of blocks and their common size in Section~\ref{sec:blocks}; length of $b$ in Section~\ref{sec:renyi}.\\
+$B$ & Number of blocks of unequal size in Section~\ref{sec:blocks}.\\
+$\mu$, $\mu_j$ & Partial mean in substitution or balancing, and mean of block $j$, respectively.\\
+$M_f$, $M_r$ & Quasi-arithmetic mean generated by $f$ and power mean of order $r$.\\
+$\widetilde M_f$, $s$ & Homogeneous normalisation of a mean and the sum of its input values.\\
+$N$, $n_i$ & Total population size and count in class $i$.\\
+$k$, $C_i$ & Number of possible classes and class $i$.\\
+$p_i$, $\mathbf{p}$ & Relative abundance and vector of relative abundances.\\
+$\pi_i$ & True share of class $i$ in the sampling model of Section~\ref{sec:variability}.\\
+$\support$, $k_+$ & Support of positive shares and its cardinality.\\
+$\lambda$, $\lambda'$ & Probability of matching classes with and without replacement, respectively.\\
+$V$ & Normalised Gini--Simpson index for $k$ possible classes.\\
+$H$, $J$ & Shannon entropy in nats and normalised entropy relative to $k$.\\
+$q$, $D_q$ & Diversity order and corresponding Hill number.\\
+$D_{-\infty}$, $D_{+\infty}$ & Reciprocals of the smallest and largest positive shares, respectively.\\
+$H_q$, $H_g$ & R\'enyi entropy and quasi-arithmetic mean of surprisals.\\
+$I_i$, $\boldsymbol{I}$ & Surprisal (self-information) of outcome $i$ and vector of surprisals on the support.\\
+$\psi$ & Change of variable from surprisal to probability.\\
+$a\otimes b$ & Independent product of two probability distributions.\\
+\end{longtable}
+\endgroup
+\setlength{\bibsep}{5pt plus 1.2pt minus 0.8pt}
+\renewcommand{\bibsection}{\section*{References}\markboth{References}{}\addcontentsline{toc}{section}{References}}
+\bibliographystyle{plainnat}
+\bibliography{kolmogorov_references_v4}
+\end{document}
